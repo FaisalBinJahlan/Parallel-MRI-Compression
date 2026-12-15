@@ -4,7 +4,7 @@ Sequential baseline for medical image compression on multicore CPUs. Stage 1 run
 
 ## Setup and run
 
-Use Python 3.10 or newer. Open PowerShell in this repository's root:
+Use Python 3.10 or newer. Open PowerShell inside the `stage1-sequential/` directory:
 
 ```powershell
 python -m venv .venv
@@ -24,4 +24,4 @@ The original compression algorithms come from [FaisalBinJahlan/medical-image-pro
 - `ARTI503_Shared_Team_Benchmark.xlsx`: shared team workbook.
 - `.gitignore`: excludes environments, datasets, archive metadata and local outputs.
 
-See [STAGE1.md](STAGE1.md) for result files and comparison rules. The updated Word report has not yet been supplied and is not included.
+See [STAGE1.md](STAGE1.md) for result files and comparison rules. The public workbook uses numbered member labels and leaves academic ID cells blank.

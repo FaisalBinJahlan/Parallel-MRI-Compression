@@ -2,7 +2,7 @@
 
 ## Team procedure
 
-1. Follow the setup command in README and run from the repository root.
+1. Follow the setup commands in [README](README.md) and run from the `stage1-sequential/` directory.
 2. Use your member label (for example, Member 01) and an explicit `--dataset` path. Use the same dataset folder structure and image contents as the rest of the team.
 3. Confirm the banner shows workloads `(20, 50, 100)` and 3 repeats. The older four-image runner is not the final Stage 1 benchmark.
 4. Close unnecessary applications and keep the machine's power settings consistent during measurement.

@@ -2,7 +2,7 @@
 
 The sequential implementation comes from [srt8-k/Parallel-Computer-project](https://github.com/srt8-k/Parallel-Computer-project/tree/18043870b751c5d11b65ddc1308f183cc3348fc6),
 revision `18043870b751c5d11b65ddc1308f183cc3348fc6`. The four compressor modules
-are preserved byte for byte. The original sequential guide is retained.
+are preserved byte for byte. The sequential guide is adapted to this repository's folder layout and member labels.
 
 The parallel runner is the reference Stage 3 implementation. Algorithm and timing
 logic are unchanged. Both sequential dependency copies replace personal-name prompts and examples
