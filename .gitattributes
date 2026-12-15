@@ -1,0 +1,5 @@
+# Preserve exact bytes used by source and evidence checksums.
+* -text
+*.pdf binary
+*.zip binary
+*.xlsx binary
