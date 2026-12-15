@@ -1,0 +1,62 @@
+{
+  "Member 01": {
+    "Huffman": 22.45,
+    "RLE": 41.7,
+    "K-Means": 96.06,
+    "ROI K-Means": 109.24
+  },
+  "Member 02": {
+    "Huffman": 9.26,
+    "RLE": 15.65,
+    "K-Means": 45.67,
+    "ROI K-Means": 51.1
+  },
+  "Member 03": {
+    "Huffman": 14.269399,
+    "RLE": 32.112277,
+    "K-Means": 65.094816,
+    "ROI K-Means": 69.350496
+  },
+  "Member 04": {
+    "Huffman": 17.51252,
+    "RLE": 41.477329,
+    "K-Means": 94.961513,
+    "ROI K-Means": 121.083395
+  },
+  "Member 05": {
+    "Huffman": 15.048,
+    "RLE": 23.729,
+    "K-Means": 56.516,
+    "ROI K-Means": 63.437
+  },
+  "Member 06": {
+    "Huffman": 7.91,
+    "RLE": 14.479,
+    "K-Means": 33.535,
+    "ROI K-Means": 36.982
+  },
+  "Member 07": {
+    "Huffman": 76.301,
+    "RLE": 104.156,
+    "K-Means": 282.639,
+    "ROI K-Means": 324.41
+  },
+  "Member 08": {
+    "Huffman": 15.496556,
+    "RLE": 21.1171,
+    "K-Means": 60.629066,
+    "ROI K-Means": 67.851941
+  },
+  "Member 09": {
+    "Huffman": 8.549,
+    "RLE": 13.417,
+    "K-Means": 40.065,
+    "ROI K-Means": 44.102
+  },
+  "Member 10": {
+    "Huffman": 9.732,
+    "RLE": 15.084,
+    "K-Means": 41.351,
+    "ROI K-Means": 47.063
+  }
+}

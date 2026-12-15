@@ -1,0 +1,1707 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "images": [
+    {
+      "index": 0,
+      "path": "Testing/glioma/Te-gl_0010.jpg",
+      "roi_fraction": 0.3514404296875,
+      "K-Means": {
+        "ssim": 0.9277618490098484,
+        "pixel_sha256": "77419dd15b796e89ce625d210755ed0233d5f4f782f309f110640cb61ed2581d",
+        "psnr_inside_db": 27.826297914026057,
+        "psnr_outside_db": 42.628950395485006
+      },
+      "ROI K-Means": {
+        "ssim": 0.9768232521629469,
+        "pixel_sha256": "468232bb9412bf3ed35b260bab50bff1851aab8631823a937b2a6d8d4924d59f",
+        "psnr_inside_db": 37.86463129919268,
+        "psnr_outside_db": 43.561669523805584
+      }
+    },
+    {
+      "index": 1,
+      "path": "Testing/meningioma/Te-me_0010.jpg",
+      "roi_fraction": 0.5231736263736264,
+      "K-Means": {
+        "ssim": 0.8957658328649847,
+        "pixel_sha256": "95dca124563125e12d5b5d3767c9722fc25ea31d9d330876b1b124390dd5d668",
+        "psnr_inside_db": 31.64610979890018,
+        "psnr_outside_db": 33.46676249004821
+      },
+      "ROI K-Means": {
+        "ssim": 0.9671375186186784,
+        "pixel_sha256": "1a57235da826caca42ce2d4d039281dfc7d54f4c7ab6d5ed5009891eec2148b0",
+        "psnr_inside_db": 36.55945466681765,
+        "psnr_outside_db": 37.21530542461521
+      }
+    },
+    {
+      "index": 2,
+      "path": "Testing/notumor/Te-no_0010.jpg",
+      "roi_fraction": 0.14743853462631012,
+      "K-Means": {
+        "ssim": 0.8946813847762772,
+        "pixel_sha256": "d21f1a855ff1a85380370ab58bf6bf9b22e571244f7eebb840e4d7ade2d271af",
+        "psnr_inside_db": 22.81791235814297,
+        "psnr_outside_db": 33.194627485218504
+      },
+      "ROI K-Means": {
+        "ssim": 0.8633971899765256,
+        "pixel_sha256": "613ee32835ec42126bf16692376927d6fe812ccc3d5a9a49e8b9f130954ea1f7",
+        "psnr_inside_db": 43.4106714610914,
+        "psnr_outside_db": 30.432937319739324
+      }
+    },
+    {
+      "index": 3,
+      "path": "Testing/pituitary/Te-pi_0010.jpg",
+      "roi_fraction": 0.40825653076171875,
+      "K-Means": {
+        "ssim": 0.7974263802329327,
+        "pixel_sha256": "32be9e11a39f36aa3c6fb95b403c7e1a7e68da14cbd01aa92db7c51c2894faee",
+        "psnr_inside_db": 32.147152213999306,
+        "psnr_outside_db": 35.17003165327809
+      },
+      "ROI K-Means": {
+        "ssim": 0.9646764882644351,
+        "pixel_sha256": "59ce510b3ca20b6de1edbfa20e882a4af85efa72b45645d540827e58ee2105a4",
+        "psnr_inside_db": 37.709412779303214,
+        "psnr_outside_db": 39.93340999599985
+      }
+    },
+    {
+      "index": 4,
+      "path": "Training/glioma/Tr-gl_0010.jpg",
+      "roi_fraction": 0.4085350036621094,
+      "K-Means": {
+        "ssim": 0.8652813194209084,
+        "pixel_sha256": "e7d0e9aeab8b38bad53b3745013a24c47fddcd15ea46d44b39205cc8992a26af",
+        "psnr_inside_db": 32.587847580412785,
+        "psnr_outside_db": 37.879902801600956
+      },
+      "ROI K-Means": {
+        "ssim": 0.9311151595335705,
+        "pixel_sha256": "b0e332e0bb8e17514cefeb90b7518c8b985f2cdb6127b8ae05ea1902d3c49c06",
+        "psnr_inside_db": 33.69413098456536,
+        "psnr_outside_db": 42.38066302993836
+      }
+    },
+    {
+      "index": 5,
+      "path": "Training/meningioma/Tr-me_0010.jpg",
+      "roi_fraction": 0.3126220703125,
+      "K-Means": {
+        "ssim": 0.9248870431778352,
+        "pixel_sha256": "51076b273ec0699a7fa9764b108264c6d6eae901e23b8893438cbdb1f571c573",
+        "psnr_inside_db": 29.324824230599962,
+        "psnr_outside_db": 42.47623428581048
+      },
+      "ROI K-Means": {
+        "ssim": 0.9748077372208859,
+        "pixel_sha256": "03b477ebcec9a8bdaba744b1c97c66e6629f3ab3419f22e65eb2cc4559bbc3f2",
+        "psnr_inside_db": 38.15313952526465,
+        "psnr_outside_db": 43.28446860069877
+      }
+    },
+    {
+      "index": 6,
+      "path": "Training/notumor/Tr-no_0010.jpg",
+      "roi_fraction": 0.34089876543209874,
+      "K-Means": {
+        "ssim": 0.9574688796373823,
+        "pixel_sha256": "198a5225f6b1c20cf653f6d27b79bf5506c596d0d18ae6c7910ff8ae6fe252f2",
+        "psnr_inside_db": 28.535552991091507,
+        "psnr_outside_db": 42.260368026968926
+      },
+      "ROI K-Means": {
+        "ssim": 0.9896416685658913,
+        "pixel_sha256": "3bef04bec53301f1b3946bda334b95360f412120a6ea4bd38ca0cd1478dff039",
+        "psnr_inside_db": 35.86382346342855,
+        "psnr_outside_db": 42.10344080568532
+      }
+    },
+    {
+      "index": 7,
+      "path": "Training/pituitary/Tr-pi_0010.jpg",
+      "roi_fraction": 0.505706787109375,
+      "K-Means": {
+        "ssim": 0.8978374847450757,
+        "pixel_sha256": "c54f9fc3167cd664c364b021f048cb2d0a50598a81afd1faa544eb5ae00b4864",
+        "psnr_inside_db": 29.68838578175751,
+        "psnr_outside_db": 37.834173263573575
+      },
+      "ROI K-Means": {
+        "ssim": 0.9653668227958698,
+        "pixel_sha256": "1e2ce9fd11e9a4c7826e7c594a351d55c5f8547ea93b50be9715edb345a89f55",
+        "psnr_inside_db": 36.72964041988055,
+        "psnr_outside_db": 39.22361599487117
+      }
+    },
+    {
+      "index": 8,
+      "path": "Testing/glioma/Te-gl_0011.jpg",
+      "roi_fraction": 0.3076629638671875,
+      "K-Means": {
+        "ssim": 0.9102385431150357,
+        "pixel_sha256": "eefca6df18f93747fe55a923577d9099d0c1f43b257c978e24d3f7dff30d85a6",
+        "psnr_inside_db": 29.058710835422357,
+        "psnr_outside_db": 41.22720616930238
+      },
+      "ROI K-Means": {
+        "ssim": 0.9674005649257267,
+        "pixel_sha256": "8f414796fe3e7fc8f02728eb4042eb56a326a407e7ef07c28ef220c082b8f75b",
+        "psnr_inside_db": 36.5730720773055,
+        "psnr_outside_db": 42.18947004326062
+      }
+    },
+    {
+      "index": 9,
+      "path": "Testing/meningioma/Te-me_0011.jpg",
+      "roi_fraction": 0.15912556053811658,
+      "K-Means": {
+        "ssim": 0.9422363084462806,
+        "pixel_sha256": "87123c877896f07fda1a6d4751533ef3fd40570dfca7233e20e7f55f5122a786",
+        "psnr_inside_db": 23.094466239357104,
+        "psnr_outside_db": 38.84116027888246
+      },
+      "ROI K-Means": {
+        "ssim": 0.9450995654716697,
+        "pixel_sha256": "7061dd9314ad0f85e709bc3bc423f4e915ea4940ba6850e5fdf2a1b5f714ce47",
+        "psnr_inside_db": 33.425484516001724,
+        "psnr_outside_db": 36.15591224347845
+      }
+    },
+    {
+      "index": 10,
+      "path": "Testing/notumor/Te-no_0011.jpg",
+      "roi_fraction": 0.4485779948290721,
+      "K-Means": {
+        "ssim": 0.9415850322434153,
+        "pixel_sha256": "43d91640555dc1028b1ba93642c344e13cca7e354285f342b37ebf3fb7da3632",
+        "psnr_inside_db": 31.78972039206738,
+        "psnr_outside_db": 35.27281039286602
+      },
+      "ROI K-Means": {
+        "ssim": 0.9882308407395566,
+        "pixel_sha256": "58b1b09d63c7c7acb8b29021f293663637944ebe10c15e3258df1bbdc97f108d",
+        "psnr_inside_db": 38.68880648138604,
+        "psnr_outside_db": 43.536857127029485
+      }
+    },
+    {
+      "index": 11,
+      "path": "Testing/pituitary/Te-pi_0011.jpg",
+      "roi_fraction": 0.4205741882324219,
+      "K-Means": {
+        "ssim": 0.8571667243409558,
+        "pixel_sha256": "a2839d78bbe6da9048794e9c1e48261d45f0d891c5f957a1e498bb26a7ecbae1",
+        "psnr_inside_db": 30.154112822171175,
+        "psnr_outside_db": 35.74610193953567
+      },
+      "ROI K-Means": {
+        "ssim": 0.9443630315027632,
+        "pixel_sha256": "8c25a63af3ea8b7a7b35073548d235c6a80c61096fd2dc81a7bae7d01537b9d5",
+        "psnr_inside_db": 37.269599152522616,
+        "psnr_outside_db": 39.277959294143876
+      }
+    },
+    {
+      "index": 12,
+      "path": "Training/glioma/Tr-gl_0011.jpg",
+      "roi_fraction": 0.3887519836425781,
+      "K-Means": {
+        "ssim": 0.9131459208348719,
+        "pixel_sha256": "d3e09dd76ee43a00d4c53e3231e8df32507e1f63e6b375e5c7df46ecc7f9e6cc",
+        "psnr_inside_db": 27.73053064033755,
+        "psnr_outside_db": 42.88617862307267
+      },
+      "ROI K-Means": {
+        "ssim": 0.9687539111351897,
+        "pixel_sha256": "32e1c44ee979c9972f7c7fe5fa9e0237f626c9d37a05580d8232149ac6db4ad7",
+        "psnr_inside_db": 37.72625462674454,
+        "psnr_outside_db": 41.392814836169734
+      }
+    },
+    {
+      "index": 13,
+      "path": "Training/meningioma/Tr-me_0011.jpg",
+      "roi_fraction": 0.2912139892578125,
+      "K-Means": {
+        "ssim": 0.8996772778401312,
+        "pixel_sha256": "8c0ad9cd190d958d19abe399db82c6567626718320ae039f26d50ce381f35d72",
+        "psnr_inside_db": 25.36388711685489,
+        "psnr_outside_db": 40.93576463266017
+      },
+      "ROI K-Means": {
+        "ssim": 0.9713077996149702,
+        "pixel_sha256": "f8eda2e839873c7b8b57b35c6cdd8976af210b16606637818cdfa9b4ab895d72",
+        "psnr_inside_db": 36.873639303327124,
+        "psnr_outside_db": 44.07412945234715
+      }
+    },
+    {
+      "index": 14,
+      "path": "Training/notumor/Tr-no_0011.jpg",
+      "roi_fraction": 0.40919123204837493,
+      "K-Means": {
+        "ssim": 0.8516898815890922,
+        "pixel_sha256": "d9a98f64e64467203b681f09e70d2d101a52a8cee44281bc168aaf1dafcaecd6",
+        "psnr_inside_db": 31.871863099038986,
+        "psnr_outside_db": 39.20100424231643
+      },
+      "ROI K-Means": {
+        "ssim": 0.9713307964458285,
+        "pixel_sha256": "f4d65b00e1233b23287695c31501e12f7bb3dce659da1bc7eb99101e2dc3a0cb",
+        "psnr_inside_db": 39.164272577652895,
+        "psnr_outside_db": 43.35664727567446
+      }
+    },
+    {
+      "index": 15,
+      "path": "Training/pituitary/Tr-pi_0011.jpg",
+      "roi_fraction": 0.5221443176269531,
+      "K-Means": {
+        "ssim": 0.8429270057061116,
+        "pixel_sha256": "570d8defad41c639e31c9c24108bf832d29e245fc9ab3cdc7ea77e61b169fcae",
+        "psnr_inside_db": 31.692640369782083,
+        "psnr_outside_db": 34.043610022294104
+      },
+      "ROI K-Means": {
+        "ssim": 0.9656565178229749,
+        "pixel_sha256": "d14a3c3be60d5785bb033f1d0cdb46b1524c73a9f4de12f4eddb4b15f1014691",
+        "psnr_inside_db": 38.00848284118438,
+        "psnr_outside_db": 38.56701693867921
+      }
+    },
+    {
+      "index": 16,
+      "path": "Testing/glioma/Te-gl_0012.jpg",
+      "roi_fraction": 0.3278007507324219,
+      "K-Means": {
+        "ssim": 0.9400002801960444,
+        "pixel_sha256": "d7f81c883e43500ef6fbb88fa019ab0bd730c000577e1b961ecc5e876a84757a",
+        "psnr_inside_db": 30.141273766994836,
+        "psnr_outside_db": 45.65661649130952
+      },
+      "ROI K-Means": {
+        "ssim": 0.9795836426452994,
+        "pixel_sha256": "d6ead47083000dc8f1998e30bb01f34814bf3bdff568545a1a497f4e4e473efa",
+        "psnr_inside_db": 38.03540371658565,
+        "psnr_outside_db": 45.35953454837707
+      }
+    },
+    {
+      "index": 17,
+      "path": "Testing/meningioma/Te-me_0012.jpg",
+      "roi_fraction": 0.6598101757000062,
+      "K-Means": {
+        "ssim": 0.8600989794163162,
+        "pixel_sha256": "33487dc2c0a8c64a1123914974644acdde627368ba318a1af8195f93ec237e0b",
+        "psnr_inside_db": 31.397057226013946,
+        "psnr_outside_db": 30.073259930260996
+      },
+      "ROI K-Means": {
+        "ssim": 0.9472577617132247,
+        "pixel_sha256": "fc2852b602099f0341423db7931ff8029e47743280f391cdb10526928a689719",
+        "psnr_inside_db": 39.926332288250514,
+        "psnr_outside_db": 32.68958961535463
+      }
+    },
+    {
+      "index": 18,
+      "path": "Testing/notumor/Te-no_0012.jpg",
+      "roi_fraction": 0.39137460499856364,
+      "K-Means": {
+        "ssim": 0.9478558726167222,
+        "pixel_sha256": "231cebfed98750ed223cc191c37a5a54860cc4540efddad65a1bb5056592a54f",
+        "psnr_inside_db": 31.320716276372323,
+        "psnr_outside_db": 36.536854335890425
+      },
+      "ROI K-Means": {
+        "ssim": 0.9856115638125001,
+        "pixel_sha256": "d89086dc8214e5f2be4836d2d60570c8e62c288e2cfcfee3b80bda6515162913",
+        "psnr_inside_db": 38.504909003036865,
+        "psnr_outside_db": 40.89526419621285
+      }
+    },
+    {
+      "index": 19,
+      "path": "Testing/pituitary/Te-pi_0012.jpg",
+      "roi_fraction": 0.3639793395996094,
+      "K-Means": {
+        "ssim": 0.9116317800916346,
+        "pixel_sha256": "17be11eda1680ebbcb885013c2da4e078f8b8b189133783c356b86b1cb87f652",
+        "psnr_inside_db": 28.576950241842653,
+        "psnr_outside_db": 42.50033012052487
+      },
+      "ROI K-Means": {
+        "ssim": 0.9763130664799167,
+        "pixel_sha256": "df4f9e5c156ae8e5b274cd79308497ea5b546bf7d3252b1a422543febd703809",
+        "psnr_inside_db": 39.69861002797679,
+        "psnr_outside_db": 42.42193668412047
+      }
+    },
+    {
+      "index": 20,
+      "path": "Training/glioma/Tr-gl_0012.jpg",
+      "roi_fraction": 0.42510986328125,
+      "K-Means": {
+        "ssim": 0.9273484411925105,
+        "pixel_sha256": "590803d72cfbb284c8e1fe1387cc535be7119a7fab8018d779368e75c3301e79",
+        "psnr_inside_db": 29.785985515288278,
+        "psnr_outside_db": 42.912989383876706
+      },
+      "ROI K-Means": {
+        "ssim": 0.9753327538918619,
+        "pixel_sha256": "790f8985a519eab6e651732425669949b1634ab85faa6771fc3bbcf063b38d12",
+        "psnr_inside_db": 37.68975620931021,
+        "psnr_outside_db": 43.04707402808069
+      }
+    },
+    {
+      "index": 21,
+      "path": "Training/meningioma/Tr-me_0012.jpg",
+      "roi_fraction": 0.2545166015625,
+      "K-Means": {
+        "ssim": 0.881228141023044,
+        "pixel_sha256": "12a96179f6b1b35dbc180de7120664a4dea73c60a68d602e102094cdcb3bcbd6",
+        "psnr_inside_db": 22.734034225542654,
+        "psnr_outside_db": 41.60272497619742
+      },
+      "ROI K-Means": {
+        "ssim": 0.974247279941159,
+        "pixel_sha256": "a0508dbfbbcba9db13ef896b89ecb0c27cc3fa39167dad44197faec09325635c",
+        "psnr_inside_db": 33.90150728574243,
+        "psnr_outside_db": 42.73463817050448
+      }
+    },
+    {
+      "index": 22,
+      "path": "Training/notumor/Tr-no_0012.jpg",
+      "roi_fraction": 0.40919123204837493,
+      "K-Means": {
+        "ssim": 0.9135123876740909,
+        "pixel_sha256": "3b8e41745bc0d862ec623b90ed5d38f4c99f4f87000ed48fff1165dcdba9d49e",
+        "psnr_inside_db": 28.650156609546464,
+        "psnr_outside_db": 42.00790608951495
+      },
+      "ROI K-Means": {
+        "ssim": 0.9732955488846734,
+        "pixel_sha256": "fb918dc1c0b653294f9140085297bc28ae27a79295b9103c62971f4a5beaf8eb",
+        "psnr_inside_db": 35.07741117686444,
+        "psnr_outside_db": 43.616948632450686
+      }
+    },
+    {
+      "index": 23,
+      "path": "Training/pituitary/Tr-pi_0012.jpg",
+      "roi_fraction": 0.4571952819824219,
+      "K-Means": {
+        "ssim": 0.9109905509694265,
+        "pixel_sha256": "3072fea9bb2005b6a41375182cd8b0efc78e8ea3ab74e9eee277d6ee7bc0ca72",
+        "psnr_inside_db": 28.537044501315073,
+        "psnr_outside_db": 40.807353245634765
+      },
+      "ROI K-Means": {
+        "ssim": 0.9665575655994021,
+        "pixel_sha256": "e68dfc640022c771391270410df1a790c7370a9f1ac0b56a7966bbfbd0c6d86e",
+        "psnr_inside_db": 34.948386341054515,
+        "psnr_outside_db": 40.807353245634765
+      }
+    },
+    {
+      "index": 24,
+      "path": "Testing/glioma/Te-gl_0013.jpg",
+      "roi_fraction": 0.2695198059082031,
+      "K-Means": {
+        "ssim": 0.9294612020009327,
+        "pixel_sha256": "46e004dbec968e601553274d604e1f1387c0a0f7d116ca6215c853f651f2564c",
+        "psnr_inside_db": 25.93868157617495,
+        "psnr_outside_db": 44.75261424513213
+      },
+      "ROI K-Means": {
+        "ssim": 0.9773772629256414,
+        "pixel_sha256": "7fac861bb83e801e0089309f933a7540d321393cf958d86ddea6cb9b44f436d2",
+        "psnr_inside_db": 32.69425582438701,
+        "psnr_outside_db": 44.91291220055232
+      }
+    },
+    {
+      "index": 25,
+      "path": "Testing/meningioma/Te-me_0013.jpg",
+      "roi_fraction": 0.4358680240245981,
+      "K-Means": {
+        "ssim": 0.8693895702698438,
+        "pixel_sha256": "2f22b673d3dbb9c34b32eb5cda2d61ab81bcdaf32d5e8f133c0c3faa808f9c57",
+        "psnr_inside_db": 26.036648800010273,
+        "psnr_outside_db": 36.492564990688244
+      },
+      "ROI K-Means": {
+        "ssim": 0.9425015433623259,
+        "pixel_sha256": "74c4349e3ef644f6580fbde758edc7b7716f34c20e6391f6523c16ab14a1ecbf",
+        "psnr_inside_db": 37.0481325242866,
+        "psnr_outside_db": 34.87317618199403
+      }
+    },
+    {
+      "index": 26,
+      "path": "Testing/notumor/Te-no_0013.jpg",
+      "roi_fraction": 0.22068424356559949,
+      "K-Means": {
+        "ssim": 0.8912433488491441,
+        "pixel_sha256": "5bdbea8cecebc4a1bf8311f22ef03f690326ac5c95fce08d326bf9a21f021054",
+        "psnr_inside_db": 25.476099270244074,
+        "psnr_outside_db": 33.458667512143954
+      },
+      "ROI K-Means": {
+        "ssim": 0.8906729836048216,
+        "pixel_sha256": "c80d9ad28c88e9529069434c49208bc76bbdeecf9bc79aa475aef7b5e9bdae55",
+        "psnr_inside_db": 38.443271760992886,
+        "psnr_outside_db": 31.102947965637554
+      }
+    },
+    {
+      "index": 27,
+      "path": "Testing/pituitary/Te-pi_0013.jpg",
+      "roi_fraction": 0.4327735900878906,
+      "K-Means": {
+        "ssim": 0.9320091322037567,
+        "pixel_sha256": "7c77024856df27cbaeb65f3d28f59ae76a5d5c9df559bc0b5f1786fa8627cd78",
+        "psnr_inside_db": 31.51619861807383,
+        "psnr_outside_db": 40.98117922893144
+      },
+      "ROI K-Means": {
+        "ssim": 0.9784309666125243,
+        "pixel_sha256": "5ab86aad4031ac7c1727137ee3f6475f4ec11e01913d6afd25294decf8994b79",
+        "psnr_inside_db": 38.253354457824514,
+        "psnr_outside_db": 43.34436196946786
+      }
+    },
+    {
+      "index": 28,
+      "path": "Training/glioma/Tr-gl_0013.jpg",
+      "roi_fraction": 0.3592643737792969,
+      "K-Means": {
+        "ssim": 0.9018120314927724,
+        "pixel_sha256": "49e5ec8a79057a52fd1d1fc5f8402b9ce4cc16854a93553f3a8a64be8fc000a5",
+        "psnr_inside_db": 26.80899520727116,
+        "psnr_outside_db": 40.879128787050654
+      },
+      "ROI K-Means": {
+        "ssim": 0.9583786067435246,
+        "pixel_sha256": "4a7af228ead904b7bf2510e1fbc8ea38d2e78a79f1885661440b188b90038cc8",
+        "psnr_inside_db": 35.80302981701951,
+        "psnr_outside_db": 40.06937556832169
+      }
+    },
+    {
+      "index": 29,
+      "path": "Training/meningioma/Tr-me_0013.jpg",
+      "roi_fraction": 0.34357452392578125,
+      "K-Means": {
+        "ssim": 0.923214520832064,
+        "pixel_sha256": "2cbde6a1473c6c2aae9ef46f7b64af88ecd04bdc17b066d78b0ae5ee3e3297ce",
+        "psnr_inside_db": 28.61083823597452,
+        "psnr_outside_db": 40.20264957216238
+      },
+      "ROI K-Means": {
+        "ssim": 0.968971475040977,
+        "pixel_sha256": "17c21aea151856b72a796d3bf041ec226c5dbc895f382ec333575085178f6081",
+        "psnr_inside_db": 35.20634306558029,
+        "psnr_outside_db": 40.92742503621282
+      }
+    },
+    {
+      "index": 30,
+      "path": "Training/notumor/Tr-no_0013.jpg",
+      "roi_fraction": 0.4267750062988158,
+      "K-Means": {
+        "ssim": 0.9146571593860909,
+        "pixel_sha256": "9ce3eac14cd7a9b0cf3cb80387e0bd690c77dc55ffb55d97640160ac7c78589a",
+        "psnr_inside_db": 29.154603447522824,
+        "psnr_outside_db": 42.60458350608061
+      },
+      "ROI K-Means": {
+        "ssim": 0.9733818586150864,
+        "pixel_sha256": "efc1f99f8cd98f3a46d0774a16834b85b05fd2c95def0fbd2328a297b984a590",
+        "psnr_inside_db": 35.60097477514623,
+        "psnr_outside_db": 44.5385028114017
+      }
+    },
+    {
+      "index": 31,
+      "path": "Training/pituitary/Tr-pi_0013.jpg",
+      "roi_fraction": 0.5375518798828125,
+      "K-Means": {
+        "ssim": 0.8624029082559145,
+        "pixel_sha256": "0c5e4644d92177755035c20c4eb3c944176aedc3dc5c2fbfb35f342f5571f59e",
+        "psnr_inside_db": 26.50591300929483,
+        "psnr_outside_db": 38.57227539313027
+      },
+      "ROI K-Means": {
+        "ssim": 0.9596688506135553,
+        "pixel_sha256": "753a4dd88f88880eee95004794f6213e21fb13be533e3e58f139cb84eb847c64",
+        "psnr_inside_db": 34.93056396287987,
+        "psnr_outside_db": 38.655298325239265
+      }
+    },
+    {
+      "index": 32,
+      "path": "Testing/glioma/Te-gl_0014.jpg",
+      "roi_fraction": 0.29021453857421875,
+      "K-Means": {
+        "ssim": 0.9504374250804974,
+        "pixel_sha256": "1a3cb240da4b9e0ce86152a5f32a6e492ce2066b79b0a0561e8e01b18c966d92",
+        "psnr_inside_db": 30.040473018847,
+        "psnr_outside_db": 44.309307119598984
+      },
+      "ROI K-Means": {
+        "ssim": 0.981326649635988,
+        "pixel_sha256": "b779b626d23c6aa75713e67e1e841a1d4bb6892b732979fc25ec319b0ef4bf4b",
+        "psnr_inside_db": 38.275147434346806,
+        "psnr_outside_db": 46.819573507173715
+      }
+    },
+    {
+      "index": 33,
+      "path": "Testing/meningioma/Te-me_0014.jpg",
+      "roi_fraction": 0.27653886280646844,
+      "K-Means": {
+        "ssim": 0.8920931401189189,
+        "pixel_sha256": "ee8096c56f3d9db142b6d1e2a7c36826233e0e4aaaf1747058f40ae97f7d563c",
+        "psnr_inside_db": 28.41650988283344,
+        "psnr_outside_db": 32.3288441070334
+      },
+      "ROI K-Means": {
+        "ssim": 0.8943761885204476,
+        "pixel_sha256": "982af01bd385dcd889112590b925ef521ced4e952aabdad94b42ca8542f04f15",
+        "psnr_inside_db": 42.67512499358317,
+        "psnr_outside_db": 29.959922710060578
+      }
+    },
+    {
+      "index": 34,
+      "path": "Testing/notumor/Te-no_0014.jpg",
+      "roi_fraction": 0.6719002201027146,
+      "K-Means": {
+        "ssim": 0.905043701057742,
+        "pixel_sha256": "27752ac2dfa943f8e7ba6c85221c21d53ff8465e50609d846863c74a510ed1ef",
+        "psnr_inside_db": 30.39674703988453,
+        "psnr_outside_db": 32.759141882969026
+      },
+      "ROI K-Means": {
+        "ssim": 0.9764567333631988,
+        "pixel_sha256": "500349841a7b809e3a1d7f98cb3c2d61889f02c0695f0511bcd8ceeeadc11b3f",
+        "psnr_inside_db": 38.82466053234216,
+        "psnr_outside_db": 38.133696415503415
+      }
+    },
+    {
+      "index": 35,
+      "path": "Testing/pituitary/Te-pi_0014.jpg",
+      "roi_fraction": 0.47922515869140625,
+      "K-Means": {
+        "ssim": 0.9018517788673666,
+        "pixel_sha256": "0cefb4c0d232c403085bcb37b62c59b648ef84fd1faaaf4021e6bd72975aa033",
+        "psnr_inside_db": 29.20307510976412,
+        "psnr_outside_db": 40.2129845779345
+      },
+      "ROI K-Means": {
+        "ssim": 0.9149119692141409,
+        "pixel_sha256": "e0a77038fb3f810227f11cd90c18df1220d9bf3ff4e14825bb1bd11a1ac02677",
+        "psnr_inside_db": 39.6549004366636,
+        "psnr_outside_db": 38.582458403148145
+      }
+    },
+    {
+      "index": 36,
+      "path": "Training/glioma/Tr-gl_0014.jpg",
+      "roi_fraction": 0.45893096923828125,
+      "K-Means": {
+        "ssim": 0.903477291323304,
+        "pixel_sha256": "896b1657da445584a780a7ba6f7cf6085d04cde2f61b73d701080b6a692efe88",
+        "psnr_inside_db": 27.809380083960047,
+        "psnr_outside_db": 40.4474858942735
+      },
+      "ROI K-Means": {
+        "ssim": 0.9691491832211739,
+        "pixel_sha256": "eb4b9c7a029e225ba5f2f58fd922ade8fd62d1505445deb4bd358fe1e7dc741f",
+        "psnr_inside_db": 35.36410301146099,
+        "psnr_outside_db": 41.446261677494356
+      }
+    },
+    {
+      "index": 37,
+      "path": "Training/meningioma/Tr-me_0014.jpg",
+      "roi_fraction": 0.2529144287109375,
+      "K-Means": {
+        "ssim": 0.8940478345139165,
+        "pixel_sha256": "02b0186269c793526fdc63f618575be275ee7c9a1aac92e117dd30c7252afdc4",
+        "psnr_inside_db": 24.490859580585884,
+        "psnr_outside_db": 40.04884190277097
+      },
+      "ROI K-Means": {
+        "ssim": 0.9707931986196192,
+        "pixel_sha256": "ec186ec5c58a01967623f0c426ddd68b1ea434ff15ea0f97cdc8acdfdf3c44d5",
+        "psnr_inside_db": 34.48868763029071,
+        "psnr_outside_db": 42.97867770022621
+      }
+    },
+    {
+      "index": 38,
+      "path": "Training/notumor/Tr-no_0014.jpg",
+      "roi_fraction": 0.4267750062988158,
+      "K-Means": {
+        "ssim": 0.9206890462125769,
+        "pixel_sha256": "939143fd6c16d5314912faa9a6bb6fe8b8a8721d93a0c87584a726664477358b",
+        "psnr_inside_db": 29.45208605673516,
+        "psnr_outside_db": 41.592745915263606
+      },
+      "ROI K-Means": {
+        "ssim": 0.9739057177983154,
+        "pixel_sha256": "c0a107ae0482c67b62063f502c2cfb59f00492c811319c78dbce4c7e8c0c084a",
+        "psnr_inside_db": 34.805155718034754,
+        "psnr_outside_db": 42.60458350608061
+      }
+    },
+    {
+      "index": 39,
+      "path": "Training/pituitary/Tr-pi_0014.jpg",
+      "roi_fraction": 0.5485038757324219,
+      "K-Means": {
+        "ssim": 0.8337469615839349,
+        "pixel_sha256": "4dcde458af483dfd63ff4fb90bb544e4a92f7e8371ab6f450fdf324e6928929f",
+        "psnr_inside_db": 31.014076631667354,
+        "psnr_outside_db": 34.11576798997769
+      },
+      "ROI K-Means": {
+        "ssim": 0.9619597545705827,
+        "pixel_sha256": "abdd78c420077f24d0076b93a90e23c0670310af7be497a0560f2d83070c3d35",
+        "psnr_inside_db": 37.39015745495185,
+        "psnr_outside_db": 37.96041305872364
+      }
+    },
+    {
+      "index": 40,
+      "path": "Testing/glioma/Te-gl_0015.jpg",
+      "roi_fraction": 0.3688697814941406,
+      "K-Means": {
+        "ssim": 0.9295271076292568,
+        "pixel_sha256": "33e8a4c33868533065e42145f1ef25556b2209619c488de41168e780aafcbedc",
+        "psnr_inside_db": 29.853376023517256,
+        "psnr_outside_db": 42.821389700504355
+      },
+      "ROI K-Means": {
+        "ssim": 0.9765029670097765,
+        "pixel_sha256": "0d4264a47d1fec8d724016ea0aa83d030c7328cac461e0bf8bcb6ca6cdb87338",
+        "psnr_inside_db": 37.742413231056645,
+        "psnr_outside_db": 43.301289674932654
+      }
+    },
+    {
+      "index": 41,
+      "path": "Testing/meningioma/Te-me_0015.jpg",
+      "roi_fraction": 0.2295368966697638,
+      "K-Means": {
+        "ssim": 0.8870680515956522,
+        "pixel_sha256": "5988f61f7ce8f754de452e264a0a6319d0f70e7d194d7c8060b5af4daeb2d6cd",
+        "psnr_inside_db": 24.920798179392136,
+        "psnr_outside_db": 30.654995524771223
+      },
+      "ROI K-Means": {
+        "ssim": 0.805739966455362,
+        "pixel_sha256": "ccbf1e3018b67f6765422ef4b573b6dec484fd2d1f5e4b9bebf069d946d1fc55",
+        "psnr_inside_db": 42.98755046166303,
+        "psnr_outside_db": 29.74858423794638
+      }
+    },
+    {
+      "index": 42,
+      "path": "Testing/notumor/Te-no_0015.jpg",
+      "roi_fraction": 0.46215168055156564,
+      "K-Means": {
+        "ssim": 0.9419270792570469,
+        "pixel_sha256": "5fe3e19b948bd8d98f03ad63a98d83201685da4ae1d2d716e3365312f3160787",
+        "psnr_inside_db": 28.929990147070576,
+        "psnr_outside_db": 39.12682596545548
+      },
+      "ROI K-Means": {
+        "ssim": 0.9800225967257407,
+        "pixel_sha256": "018fd97e3e9df5800e56a6e0d66f75933f66c16f80f2f818ab0955a218a8baab",
+        "psnr_inside_db": 36.57234911899954,
+        "psnr_outside_db": 40.880823929483
+      }
+    },
+    {
+      "index": 43,
+      "path": "Testing/pituitary/Te-pi_0015.jpg",
+      "roi_fraction": 0.4531059265136719,
+      "K-Means": {
+        "ssim": 0.9065691818626159,
+        "pixel_sha256": "2e3f28e4f902344f484961348b78c340dfb4497bcb4ad518b2d5ee1fb80e3cb7",
+        "psnr_inside_db": 29.111539566487682,
+        "psnr_outside_db": 38.953092010122276
+      },
+      "ROI K-Means": {
+        "ssim": 0.9519274264946851,
+        "pixel_sha256": "8a7404df1ff37623805549f5bb5e7dc24ef31a2570ff42151c507e8e24fac4e4",
+        "psnr_inside_db": 33.03038567165445,
+        "psnr_outside_db": 39.50950313113943
+      }
+    },
+    {
+      "index": 44,
+      "path": "Training/glioma/Tr-gl_0015.jpg",
+      "roi_fraction": 0.4824485778808594,
+      "K-Means": {
+        "ssim": 0.8942828785135849,
+        "pixel_sha256": "02d0f9a6bc66f18e7f4e1abb0948360deb3cd318608c07194b48c3038178dc50",
+        "psnr_inside_db": 27.926630770684046,
+        "psnr_outside_db": 40.17142600630082
+      },
+      "ROI K-Means": {
+        "ssim": 0.9731114262436507,
+        "pixel_sha256": "e6297150e557bc86e4e70fa95b239e26d39af71590ccdcda4d3a604f509db3ab",
+        "psnr_inside_db": 38.01509974112961,
+        "psnr_outside_db": 41.30079720240629
+      }
+    },
+    {
+      "index": 45,
+      "path": "Training/meningioma/Tr-me_0015.jpg",
+      "roi_fraction": 0.2098388671875,
+      "K-Means": {
+        "ssim": 0.9359187511559934,
+        "pixel_sha256": "ac9c8970654d18b6383ef35bcaf7a5c18f5b27060bc11f77f818cba66bc14c81",
+        "psnr_inside_db": 29.18472277131145,
+        "psnr_outside_db": 40.17559440726921
+      },
+      "ROI K-Means": {
+        "ssim": 0.9648615452602308,
+        "pixel_sha256": "af459e4edcb39fb8c6de5e2a79df6d047a0d18bc3d77b7152d0efcb266eb4d5e",
+        "psnr_inside_db": 38.45077666785328,
+        "psnr_outside_db": 38.91806031313246
+      }
+    },
+    {
+      "index": 46,
+      "path": "Training/notumor/Tr-no_0015.jpg",
+      "roi_fraction": 0.4143789367598891,
+      "K-Means": {
+        "ssim": 0.9190292875715965,
+        "pixel_sha256": "a6a3743423fd3342410bd8d8e68f0b59ae191fe2a4846b505550f1f3f72a9e9e",
+        "psnr_inside_db": 28.25019768894011,
+        "psnr_outside_db": 38.67072554467155
+      },
+      "ROI K-Means": {
+        "ssim": 0.9628593691299838,
+        "pixel_sha256": "d6c3a1fd4e7fdbefe7d956f058183b40b74bd8b3cfcc20cbd2982e210151c0d1",
+        "psnr_inside_db": 30.757828895851894,
+        "psnr_outside_db": 39.18659380918892
+      }
+    },
+    {
+      "index": 47,
+      "path": "Training/pituitary/Tr-pi_0015.jpg",
+      "roi_fraction": 0.5558967590332031,
+      "K-Means": {
+        "ssim": 0.8517818660510963,
+        "pixel_sha256": "45619106a4ed885aa9e253380ded982ec8522b8625234234062fa84ba9ac8a47",
+        "psnr_inside_db": 26.263905842169205,
+        "psnr_outside_db": 37.282431377718396
+      },
+      "ROI K-Means": {
+        "ssim": 0.9607363220338675,
+        "pixel_sha256": "459838e258a294d7f2bf33ad3202f086f3da85dbbb08c87996893ccc0a7d52f8",
+        "psnr_inside_db": 35.9171557265265,
+        "psnr_outside_db": 38.20513473605907
+      }
+    },
+    {
+      "index": 48,
+      "path": "Testing/glioma/Te-gl_0016.jpg",
+      "roi_fraction": 0.37950897216796875,
+      "K-Means": {
+        "ssim": 0.9484713499338321,
+        "pixel_sha256": "525e0c54ddb819802aabfe33ea2d4132451adbfe0296eb1fc4ee00c614efa149",
+        "psnr_inside_db": 30.718871383816353,
+        "psnr_outside_db": 44.01286457775708
+      },
+      "ROI K-Means": {
+        "ssim": 0.976712143894587,
+        "pixel_sha256": "3b5935908899e7e4fba0b4531c95cafb39f6d2418d5c3bd6f580cb1d74cdf576",
+        "psnr_inside_db": 36.17699915354487,
+        "psnr_outside_db": 43.832715285005015
+      }
+    },
+    {
+      "index": 49,
+      "path": "Testing/meningioma/Te-me_0016.jpg",
+      "roi_fraction": 0.3131929610416031,
+      "K-Means": {
+        "ssim": 0.8483109731663188,
+        "pixel_sha256": "3ebc5cda6b6a04f98984417c7dafee8477498cf318855a950d4eedfe78b01ffc",
+        "psnr_inside_db": 28.031388258629644,
+        "psnr_outside_db": 30.937170373829645
+      },
+      "ROI K-Means": {
+        "ssim": 0.8980577743135297,
+        "pixel_sha256": "b2bdeebbb3531aa971ed7fa9ca7451fb7ce9015559f55caaa6a175240e4a48b9",
+        "psnr_inside_db": 39.0963260564222,
+        "psnr_outside_db": 31.59627496512535
+      }
+    },
+    {
+      "index": 50,
+      "path": "Testing/notumor/Te-no_0016.jpg",
+      "roi_fraction": 0.3771186440677966,
+      "K-Means": {
+        "ssim": 0.9559658704964653,
+        "pixel_sha256": "9549a917c0b2ac45d49719759182ba3f5452f28fdf497ad7ea24bee619cb9b08",
+        "psnr_inside_db": 30.7104535069522,
+        "psnr_outside_db": 39.23947438166665
+      },
+      "ROI K-Means": {
+        "ssim": 0.9898267910743076,
+        "pixel_sha256": "3a019ed21136620ec7fc237ada0cd4eed9b65cd7b506f79ba644032ad28a146b",
+        "psnr_inside_db": 35.19800173438747,
+        "psnr_outside_db": 44.95138752334163
+      }
+    },
+    {
+      "index": 51,
+      "path": "Testing/pituitary/Te-pi_0016.jpg",
+      "roi_fraction": 0.4300041198730469,
+      "K-Means": {
+        "ssim": 0.9234190711254737,
+        "pixel_sha256": "4b322a215151a8d47927e1d96f245b431477c871808297a6af15ca283a264559",
+        "psnr_inside_db": 29.335752283404034,
+        "psnr_outside_db": 40.02773908486985
+      },
+      "ROI K-Means": {
+        "ssim": 0.9751135856820995,
+        "pixel_sha256": "a02366852fcd9ff28c2bba3aa409b517f25dd37d6670270e7268418459e84f89",
+        "psnr_inside_db": 36.36268976514143,
+        "psnr_outside_db": 41.7199992318224
+      }
+    },
+    {
+      "index": 52,
+      "path": "Training/glioma/Tr-gl_0016.jpg",
+      "roi_fraction": 0.3533515930175781,
+      "K-Means": {
+        "ssim": 0.9043660651405314,
+        "pixel_sha256": "3158c8ee92845a570daa25d649b85179a5228b5fe3317f302e9c60af2a4be9c1",
+        "psnr_inside_db": 26.60360885159077,
+        "psnr_outside_db": 40.88031991699344
+      },
+      "ROI K-Means": {
+        "ssim": 0.9614114468281163,
+        "pixel_sha256": "e2469aa8b48f8106134393b1ed0b308b4f5ecfbb56a5604ac62b6e53a7f970c3",
+        "psnr_inside_db": 36.723500864832054,
+        "psnr_outside_db": 40.12336447457544
+      }
+    },
+    {
+      "index": 53,
+      "path": "Training/meningioma/Tr-me_0016.jpg",
+      "roi_fraction": 0.34195709228515625,
+      "K-Means": {
+        "ssim": 0.9338853236602447,
+        "pixel_sha256": "54aba1ed8fd025561001a4207672b1eb667a1d66b830f8843fde4326540832e9",
+        "psnr_inside_db": 29.714204513445857,
+        "psnr_outside_db": 41.73327593672714
+      },
+      "ROI K-Means": {
+        "ssim": 0.9787068079251728,
+        "pixel_sha256": "bfbc0a0d83c234d65e26d46e6a565a1e7958fb852b3f4af243e405343578412f",
+        "psnr_inside_db": 36.86675290657196,
+        "psnr_outside_db": 45.05756820376996
+      }
+    },
+    {
+      "index": 54,
+      "path": "Training/notumor/Tr-no_0016.jpg",
+      "roi_fraction": 0.4300907029478458,
+      "K-Means": {
+        "ssim": 0.9121290552612275,
+        "pixel_sha256": "c2b261aa285a311b393af6d32d39f48aa8c586c1730b88b08672026454bc915e",
+        "psnr_inside_db": 28.94748990491729,
+        "psnr_outside_db": 39.171140184537535
+      },
+      "ROI K-Means": {
+        "ssim": 0.9748749341299481,
+        "pixel_sha256": "9b2fce464d3c9a2e37f4ab8fc92943d4d11c30e6ded0fe65be76219ec420de3c",
+        "psnr_inside_db": 37.16542869757073,
+        "psnr_outside_db": 39.073280937410495
+      }
+    },
+    {
+      "index": 55,
+      "path": "Training/pituitary/Tr-pi_0016.jpg",
+      "roi_fraction": 0.5688056945800781,
+      "K-Means": {
+        "ssim": 0.8452789979330962,
+        "pixel_sha256": "ac9985dabd86d883234f4aa0f1b30a92dceb5158ba21659a7038e76099fe0053",
+        "psnr_inside_db": 30.39097953088733,
+        "psnr_outside_db": 36.4891254539834
+      },
+      "ROI K-Means": {
+        "ssim": 0.965650205573263,
+        "pixel_sha256": "b547f26217ef532b28f7c44c1fc3128cad6e0da6a9348443f6af9c66a33812c9",
+        "psnr_inside_db": 38.021097052221656,
+        "psnr_outside_db": 38.7781104206734
+      }
+    },
+    {
+      "index": 56,
+      "path": "Testing/glioma/Te-gl_0017.jpg",
+      "roi_fraction": 0.2668647766113281,
+      "K-Means": {
+        "ssim": 0.9276150977610309,
+        "pixel_sha256": "3e17ff152f1381df9a9d60ec946c20b17edecef8726e15d02b88abaedded1170",
+        "psnr_inside_db": 28.028550281339545,
+        "psnr_outside_db": 44.98016049574045
+      },
+      "ROI K-Means": {
+        "ssim": 0.9782158856308617,
+        "pixel_sha256": "b1833f5d65d208be0308c7f82243ae6e088607230c14bd3b2531cc3d4cbe85d6",
+        "psnr_inside_db": 37.78123175572629,
+        "psnr_outside_db": 45.49121945064687
+      }
+    },
+    {
+      "index": 57,
+      "path": "Testing/meningioma/Te-me_0017.jpg",
+      "roi_fraction": 0.5443056097878433,
+      "K-Means": {
+        "ssim": 0.8725202605958743,
+        "pixel_sha256": "024cdf0aa84796d38a6f813055fef6ff84419e743e4edb87037dc65ea4ac6415",
+        "psnr_inside_db": 29.620327198821773,
+        "psnr_outside_db": 34.817659340777986
+      },
+      "ROI K-Means": {
+        "ssim": 0.9577337127327188,
+        "pixel_sha256": "d7f797183d1a1a5b1a217399ce5f0b5bf31e6209383a0f4b720a18509ca2909d",
+        "psnr_inside_db": 34.539600435310824,
+        "psnr_outside_db": 37.76236583085965
+      }
+    },
+    {
+      "index": 58,
+      "path": "Testing/notumor/Te-no_0017.jpg",
+      "roi_fraction": 0.5514670610809083,
+      "K-Means": {
+        "ssim": 0.9151108432492079,
+        "pixel_sha256": "47b6e709d1e1b421da6f5a9e2dc6a11a8cdfc276f32d9064c7fe36b82c4a4a78",
+        "psnr_inside_db": 31.287609962901467,
+        "psnr_outside_db": 37.47863274180372
+      },
+      "ROI K-Means": {
+        "ssim": 0.9751887048848215,
+        "pixel_sha256": "0462e0e0ee07f056d706ce169f04a5cd8e78fc6a3353ee918f6fd1174ebe3e63",
+        "psnr_inside_db": 39.16678166989162,
+        "psnr_outside_db": 37.36444994681272
+      }
+    },
+    {
+      "index": 59,
+      "path": "Testing/pituitary/Te-pi_0017.jpg",
+      "roi_fraction": 0.3565330505371094,
+      "K-Means": {
+        "ssim": 0.8017050410444837,
+        "pixel_sha256": "449d1748a52644fecaf6557b8201292b6d7355af92b3b5ad6c970e1b03f3f91c",
+        "psnr_inside_db": 28.911731536966965,
+        "psnr_outside_db": 37.52997625529758
+      },
+      "ROI K-Means": {
+        "ssim": 0.9660060272267936,
+        "pixel_sha256": "5c6e5a3ccbb0358ea1747da104a2402cdcac55c7d9fb5f3e9918284b3d4c92f2",
+        "psnr_inside_db": 34.16371239824682,
+        "psnr_outside_db": 39.39014223120231
+      }
+    },
+    {
+      "index": 60,
+      "path": "Training/glioma/Tr-gl_0017.jpg",
+      "roi_fraction": 0.3956031799316406,
+      "K-Means": {
+        "ssim": 0.8830621203590853,
+        "pixel_sha256": "289329a9e16b7879a0d229478573fbd2668162c49bbb7655610eb209a49681cd",
+        "psnr_inside_db": 25.70653512894022,
+        "psnr_outside_db": 40.04066890146028
+      },
+      "ROI K-Means": {
+        "ssim": 0.9126619758278823,
+        "pixel_sha256": "65a0894eff117e397edf59de29b974ce5b7435d807db53629cbbaed0f4db06e1",
+        "psnr_inside_db": 34.53981840817692,
+        "psnr_outside_db": 40.68137634638197
+      }
+    },
+    {
+      "index": 61,
+      "path": "Training/meningioma/Tr-me_0017.jpg",
+      "roi_fraction": 0.38299560546875,
+      "K-Means": {
+        "ssim": 0.856304369299171,
+        "pixel_sha256": "8e264258e132ae41c10cf6e9da9ae76af3ba21e45b485d07c93dbcc152dd42b1",
+        "psnr_inside_db": 23.419164504214358,
+        "psnr_outside_db": 37.41554658715701
+      },
+      "ROI K-Means": {
+        "ssim": 0.962068437392139,
+        "pixel_sha256": "48d66da0f1c0a9510270a6bb4e02ccafcaeabd32dca905a5f15c0b1ca9cb5411",
+        "psnr_inside_db": 34.99948071257313,
+        "psnr_outside_db": 39.96938768474476
+      }
+    },
+    {
+      "index": 62,
+      "path": "Training/notumor/Tr-no_0017.jpg",
+      "roi_fraction": 0.39114678241641243,
+      "K-Means": {
+        "ssim": 0.9375676462034108,
+        "pixel_sha256": "47bf7fe37e8fb583fa6ade648cfff4841307c8a1e5d13811f1216963691c6739",
+        "psnr_inside_db": 28.250037830384205,
+        "psnr_outside_db": 39.339132781334094
+      },
+      "ROI K-Means": {
+        "ssim": 0.9786187353296071,
+        "pixel_sha256": "8ea669585f004993a5562c003d25e91a7056c13992beabe1bdec9ecec0b96521",
+        "psnr_inside_db": 33.320940984895095,
+        "psnr_outside_db": 39.617175304368516
+      }
+    },
+    {
+      "index": 63,
+      "path": "Training/pituitary/Tr-pi_0017.jpg",
+      "roi_fraction": 0.4917869567871094,
+      "K-Means": {
+        "ssim": 0.8674157028294323,
+        "pixel_sha256": "b41e732cc17569219b8f1e81cc2bbcf11b44994df175e5d1fd9e32094885db52",
+        "psnr_inside_db": 27.13727001710298,
+        "psnr_outside_db": 37.23051366020854
+      },
+      "ROI K-Means": {
+        "ssim": 0.9603660836504093,
+        "pixel_sha256": "927cc703b72c198f5545dcdbbf78b33fd44a2db1beb9920841219e866bf02dfc",
+        "psnr_inside_db": 38.797591938345434,
+        "psnr_outside_db": 39.01085097187124
+      }
+    },
+    {
+      "index": 64,
+      "path": "Testing/glioma/Te-gl_0018.jpg",
+      "roi_fraction": 0.38498687744140625,
+      "K-Means": {
+        "ssim": 0.9215872315709891,
+        "pixel_sha256": "5498f2c5117e02983530ab376b3cb26f60e2753a14c33f21083fe670889882fe",
+        "psnr_inside_db": 28.24793814739795,
+        "psnr_outside_db": 45.755999433334466
+      },
+      "ROI K-Means": {
+        "ssim": 0.9843832530824769,
+        "pixel_sha256": "13fe4e029f90698f9af31643eca18d07a0bab909a9d4cece4c54d490f90a67f5",
+        "psnr_inside_db": 36.88788779894665,
+        "psnr_outside_db": 46.124140143330614
+      }
+    },
+    {
+      "index": 65,
+      "path": "Testing/meningioma/Te-me_0018.jpg",
+      "roi_fraction": 0.6468092554929483,
+      "K-Means": {
+        "ssim": 0.8391375602394029,
+        "pixel_sha256": "cd72012b76e28ca27211a6a9678441fd52575dd67e4551e1714fbe5febfc1097",
+        "psnr_inside_db": 26.704824225200493,
+        "psnr_outside_db": 36.45909074448136
+      },
+      "ROI K-Means": {
+        "ssim": 0.9522414986507473,
+        "pixel_sha256": "e89c1d4f7ca5aca48d5cb0cad079a030b9cb19bf95cb11c8ffe166202a1fa24b",
+        "psnr_inside_db": 38.501329247925156,
+        "psnr_outside_db": 36.58708853751689
+      }
+    },
+    {
+      "index": 66,
+      "path": "Testing/notumor/Te-no_0018.jpg",
+      "roi_fraction": 0.331352341281241,
+      "K-Means": {
+        "ssim": 0.9310105010422329,
+        "pixel_sha256": "ed6dea0d197a697417adecc7950028f492bab5f3d167ffd3c646c0f6be672f01",
+        "psnr_inside_db": 30.299515716108925,
+        "psnr_outside_db": 42.04001637379897
+      },
+      "ROI K-Means": {
+        "ssim": 0.979301172338497,
+        "pixel_sha256": "6fccc70a7b3e520f848c5e9ac52d7a6a5d289b56b5c569b355f9cb5640e52a74",
+        "psnr_inside_db": 41.6253520751451,
+        "psnr_outside_db": 40.94970017920153
+      }
+    },
+    {
+      "index": 67,
+      "path": "Testing/pituitary/Te-pi_0018.jpg",
+      "roi_fraction": 0.394805908203125,
+      "K-Means": {
+        "ssim": 0.9123695634173323,
+        "pixel_sha256": "bab993ef7f42aa305e5f279e56d26fab14d1d10185f9f3c26fcf2a19b1e4ee41",
+        "psnr_inside_db": 29.527465216214207,
+        "psnr_outside_db": 38.110895871759084
+      },
+      "ROI K-Means": {
+        "ssim": 0.9719957816599955,
+        "pixel_sha256": "7474ca6afc98cedcd8aa7071f5bcda95cf7f0672922b9ff7607c2d548def9885",
+        "psnr_inside_db": 36.18139471836245,
+        "psnr_outside_db": 40.8011221328441
+      }
+    },
+    {
+      "index": 68,
+      "path": "Training/glioma/Tr-gl_0018.jpg",
+      "roi_fraction": 0.4111900329589844,
+      "K-Means": {
+        "ssim": 0.9068928864224455,
+        "pixel_sha256": "92da3a7412ba2c1b9da51d6bdd3e282f3d678f163d7d8d19d9d2cbc19a95dff4",
+        "psnr_inside_db": 29.242468253707536,
+        "psnr_outside_db": 41.36916483624059
+      },
+      "ROI K-Means": {
+        "ssim": 0.9671731362407892,
+        "pixel_sha256": "9c5f83a7683f254142a5f69d47696a10045b75adbcf47e63001dbcb02e94cf69",
+        "psnr_inside_db": 36.75860039000595,
+        "psnr_outside_db": 41.536484822862164
+      }
+    },
+    {
+      "index": 69,
+      "path": "Training/meningioma/Tr-me_0018.jpg",
+      "roi_fraction": 0.3265419006347656,
+      "K-Means": {
+        "ssim": 0.9190104530245342,
+        "pixel_sha256": "3696c720422e363f4a3be59a7eb600a949a33948478d5817e6b3063872adcc59",
+        "psnr_inside_db": 26.922806802991882,
+        "psnr_outside_db": 42.975847106482604
+      },
+      "ROI K-Means": {
+        "ssim": 0.9748357825996506,
+        "pixel_sha256": "a871b39880768c69a4aa2cdf6d2eb31e55b31bd6aff8463dbcf4035074ecd700",
+        "psnr_inside_db": 35.02870463568985,
+        "psnr_outside_db": 45.081345436652576
+      }
+    },
+    {
+      "index": 70,
+      "path": "Training/notumor/Tr-no_0018.jpg",
+      "roi_fraction": 0.5469593305348089,
+      "K-Means": {
+        "ssim": 0.8935010112339596,
+        "pixel_sha256": "785525371cec14e514fb3ed7ca824cbeee528c6b815ca1217495fe31c1277f33",
+        "psnr_inside_db": 29.16739815135495,
+        "psnr_outside_db": 36.80458233823008
+      },
+      "ROI K-Means": {
+        "ssim": 0.9755353358475475,
+        "pixel_sha256": "808d24069b7ea8d98009eea24e7ef11e27381143a48ff36e5e5a02493837469d",
+        "psnr_inside_db": 35.7141870310016,
+        "psnr_outside_db": 39.34785330339474
+      }
+    },
+    {
+      "index": 71,
+      "path": "Training/pituitary/Tr-pi_0018.jpg",
+      "roi_fraction": 0.4782562255859375,
+      "K-Means": {
+        "ssim": 0.8376457155963097,
+        "pixel_sha256": "625c1a252fa5e61de50bce55608ec5505c0730ebfdaf7653b82cdfbf975e736c",
+        "psnr_inside_db": 25.598044769943016,
+        "psnr_outside_db": 35.611409366442864
+      },
+      "ROI K-Means": {
+        "ssim": 0.9344794710293094,
+        "pixel_sha256": "f2542a6f05d6745e9d37306adf25e3924517b9f0ab6e0178ef79f94b4a18b11e",
+        "psnr_inside_db": 33.4294516709027,
+        "psnr_outside_db": 36.41263724741057
+      }
+    },
+    {
+      "index": 72,
+      "path": "Testing/glioma/Te-gl_0019.jpg",
+      "roi_fraction": 0.3194084167480469,
+      "K-Means": {
+        "ssim": 0.9398710897792534,
+        "pixel_sha256": "83c17821999c1c021fbaa0f96bc310154d8f26e87258bf38a869b7fa91e13de0",
+        "psnr_inside_db": 29.746652973959087,
+        "psnr_outside_db": 42.23008484363257
+      },
+      "ROI K-Means": {
+        "ssim": 0.9746240568793939,
+        "pixel_sha256": "b7871362ac716586a48c5424a5b917195b45f889f358b26cbef2826fd84f6219",
+        "psnr_inside_db": 35.76676833053186,
+        "psnr_outside_db": 43.43677189440509
+      }
+    },
+    {
+      "index": 73,
+      "path": "Testing/meningioma/Te-me_0019.jpg",
+      "roi_fraction": 0.34143961352657004,
+      "K-Means": {
+        "ssim": 0.9125322552370432,
+        "pixel_sha256": "9bfe14b6be35f04ae94e21a4e41245b9d4c8f0a2640b02999ed431aabaf8fc00",
+        "psnr_inside_db": 26.185222427212352,
+        "psnr_outside_db": 37.70694842158739
+      },
+      "ROI K-Means": {
+        "ssim": 0.963756036810783,
+        "pixel_sha256": "6b1f276632bd675461fb23670c628adcb8432cc6670289fffac3ab1c9073d299",
+        "psnr_inside_db": 37.72488340375989,
+        "psnr_outside_db": 37.38646856841147
+      }
+    },
+    {
+      "index": 74,
+      "path": "Testing/notumor/Te-no_0019.jpg",
+      "roi_fraction": 0.478684176478199,
+      "K-Means": {
+        "ssim": 0.9172022921668667,
+        "pixel_sha256": "562e0300a4940e9219efff5c8409d37898196ecdd1d33e81eae06fff37bb4277",
+        "psnr_inside_db": 27.94550829058137,
+        "psnr_outside_db": 37.009971762444856
+      },
+      "ROI K-Means": {
+        "ssim": 0.9826694930444109,
+        "pixel_sha256": "00ea47e7336d550377f41c9c769558ba919b7915bc9551b3bc0422e08d0c3413",
+        "psnr_inside_db": 37.594950174135974,
+        "psnr_outside_db": 39.6424138662013
+      }
+    },
+    {
+      "index": 75,
+      "path": "Testing/pituitary/Te-pi_0019.jpg",
+      "roi_fraction": 0.38246917724609375,
+      "K-Means": {
+        "ssim": 0.9216388677872396,
+        "pixel_sha256": "770e102d2accd04cf8ce57d6f73b63b26173e7fd2d4e6fe5fbaf0674899e3b0e",
+        "psnr_inside_db": 28.89062389901293,
+        "psnr_outside_db": 40.704733560528574
+      },
+      "ROI K-Means": {
+        "ssim": 0.9687015383893023,
+        "pixel_sha256": "9c78eef672887fa27d45721a5adcad6d96d5c1a190b9dff93cbf27092d62eb46",
+        "psnr_inside_db": 36.34705722089246,
+        "psnr_outside_db": 41.59076848425104
+      }
+    },
+    {
+      "index": 76,
+      "path": "Training/glioma/Tr-gl_0019.jpg",
+      "roi_fraction": 0.4495811462402344,
+      "K-Means": {
+        "ssim": 0.9009255314416478,
+        "pixel_sha256": "5e7ec448054e2f67036f0d5b533628ed3d3623c2af8a8226b3acae9947589ead",
+        "psnr_inside_db": 29.009915843020746,
+        "psnr_outside_db": 39.49288416984353
+      },
+      "ROI K-Means": {
+        "ssim": 0.9603735454529795,
+        "pixel_sha256": "c414405e2556f10344acedf2d8f34a4e9682082c1b423b31b32cdab2e34c130d",
+        "psnr_inside_db": 35.496206955320105,
+        "psnr_outside_db": 39.9908964222451
+      }
+    },
+    {
+      "index": 77,
+      "path": "Training/meningioma/Tr-me_0019.jpg",
+      "roi_fraction": 0.3033561706542969,
+      "K-Means": {
+        "ssim": 0.9059357267202954,
+        "pixel_sha256": "34a789b60d1d1922a62a5948334c6ed8726bbb09aafa7824b63f8e993af9cb55",
+        "psnr_inside_db": 26.054020111948066,
+        "psnr_outside_db": 40.74472588874685
+      },
+      "ROI K-Means": {
+        "ssim": 0.9740422165664647,
+        "pixel_sha256": "a23cbfc5cbb07e3b1a592f6461f8d77cfa33123697e6da9b7dc97f1150bac1f8",
+        "psnr_inside_db": 36.883184680243616,
+        "psnr_outside_db": 41.84128461419826
+      }
+    },
+    {
+      "index": 78,
+      "path": "Training/notumor/Tr-no_0019.jpg",
+      "roi_fraction": 0.21333837238599143,
+      "K-Means": {
+        "ssim": 0.8768845025292326,
+        "pixel_sha256": "e2ec1ef671bd485b8684888c7a7018dab1d56bc190e61ea8c33859b91a7cfb50",
+        "psnr_inside_db": 23.2129338191527,
+        "psnr_outside_db": 35.19421161865431
+      },
+      "ROI K-Means": {
+        "ssim": 0.9199515788561695,
+        "pixel_sha256": "70ceb0103fea6c8692d84a4c5703bfa000b20839bd868b1e56aa2127fab1870b",
+        "psnr_inside_db": 36.44275648592606,
+        "psnr_outside_db": 34.799229485303314
+      }
+    },
+    {
+      "index": 79,
+      "path": "Training/pituitary/Tr-pi_0019.jpg",
+      "roi_fraction": 0.4623680114746094,
+      "K-Means": {
+        "ssim": 0.8586105107792942,
+        "pixel_sha256": "f3fdad65cca17d352955dab1076530f02e671edf7ec34b9c8534eb7df6c86006",
+        "psnr_inside_db": 27.223627089175967,
+        "psnr_outside_db": 37.72648197787511
+      },
+      "ROI K-Means": {
+        "ssim": 0.9386771343284418,
+        "pixel_sha256": "1f33375be93ba84095db17269bf062641d469c8335d9b8fd1d002203faf37440",
+        "psnr_inside_db": 36.89589899118108,
+        "psnr_outside_db": 36.66155833237628
+      }
+    },
+    {
+      "index": 80,
+      "path": "Testing/glioma/Te-gl_0020.jpg",
+      "roi_fraction": 0.3622283935546875,
+      "K-Means": {
+        "ssim": 0.8750703233444074,
+        "pixel_sha256": "ca4d7c9b3495e10829f02f83b1e4f51db8c6f4840090c67fd6c20fc5778f6787",
+        "psnr_inside_db": 33.119625542436836,
+        "psnr_outside_db": 38.40307257811563
+      },
+      "ROI K-Means": {
+        "ssim": 0.9411428181957286,
+        "pixel_sha256": "7aeaf569d5af290a4b598af05d299ee4742598a5e00ddaf5917d5fd145cf3793",
+        "psnr_inside_db": 38.706929921657775,
+        "psnr_outside_db": 42.74943340523093
+      }
+    },
+    {
+      "index": 81,
+      "path": "Testing/meningioma/Te-me_0020.jpg",
+      "roi_fraction": 0.5896984065957538,
+      "K-Means": {
+        "ssim": 0.8630525650549031,
+        "pixel_sha256": "4cea02e4cdb270f316743092b387ae47aeb5ef5b7142315b2236a70859cb9b71",
+        "psnr_inside_db": 28.008113315807183,
+        "psnr_outside_db": 32.747731677495906
+      },
+      "ROI K-Means": {
+        "ssim": 0.9546543195504809,
+        "pixel_sha256": "61867ddbf45f347fca088c2daf037b287a828604e1d962b15ee425a1e96bc970",
+        "psnr_inside_db": 36.38297222664925,
+        "psnr_outside_db": 35.0830734344361
+      }
+    },
+    {
+      "index": 82,
+      "path": "Testing/notumor/Te-no_0020.jpg",
+      "roi_fraction": 0.4100114909508762,
+      "K-Means": {
+        "ssim": 0.9698690568437793,
+        "pixel_sha256": "2ccf37f298540ab9bd5042aea67be3a18c66030a969a40726b5e4f2bdb1bc847",
+        "psnr_inside_db": 34.85893293483828,
+        "psnr_outside_db": 41.94230460129838
+      },
+      "ROI K-Means": {
+        "ssim": 0.9913879441650831,
+        "pixel_sha256": "9d72a93f776f4e97b5e816dea9d3732ba2cbfe5e8ae1480ae8b3017ad436abb7",
+        "psnr_inside_db": 43.025978092437924,
+        "psnr_outside_db": 45.38457370947956
+      }
+    },
+    {
+      "index": 83,
+      "path": "Testing/pituitary/Te-pi_0020.jpg",
+      "roi_fraction": 0.4087181091308594,
+      "K-Means": {
+        "ssim": 0.8694248315750713,
+        "pixel_sha256": "b0cc6d70f1a02b597c3b189dd7401e86f8890cd797329d98c3917925545f4431",
+        "psnr_inside_db": 23.636705726800443,
+        "psnr_outside_db": 37.31303007595964
+      },
+      "ROI K-Means": {
+        "ssim": 0.9533986989635441,
+        "pixel_sha256": "83cee441a52ec8e8825ea3569138046db60a94cb09adba7deb8eb8d3890cd9b0",
+        "psnr_inside_db": 39.034595218416726,
+        "psnr_outside_db": 37.85223461631765
+      }
+    },
+    {
+      "index": 84,
+      "path": "Training/glioma/Tr-gl_0020.jpg",
+      "roi_fraction": 0.4578285217285156,
+      "K-Means": {
+        "ssim": 0.8796976721515282,
+        "pixel_sha256": "b00202f70e69b945e2d2ed5d3a0e56d63d497eb8bc122cff56011006d887c814",
+        "psnr_inside_db": 28.246742669231946,
+        "psnr_outside_db": 40.069413540120856
+      },
+      "ROI K-Means": {
+        "ssim": 0.9485805385196292,
+        "pixel_sha256": "8ce2d438faddb7d62fcb385903aad43416cdc9b42f80dba9d06477e540214449",
+        "psnr_inside_db": 37.250359286260405,
+        "psnr_outside_db": 40.08750525206424
+      }
+    },
+    {
+      "index": 85,
+      "path": "Training/meningioma/Tr-me_0020.jpg",
+      "roi_fraction": 0.28818511962890625,
+      "K-Means": {
+        "ssim": 0.9201763336548329,
+        "pixel_sha256": "77c163a0cd6bf85c5e3bb1d36acbe83ac7d8372c82f6c3959d14b417f10f15e6",
+        "psnr_inside_db": 26.119517026137522,
+        "psnr_outside_db": 40.13512816654892
+      },
+      "ROI K-Means": {
+        "ssim": 0.970027237226738,
+        "pixel_sha256": "39fce75016a3a7cf1d1841bec585b48962d305cacc8edb2682266b1b1c550977",
+        "psnr_inside_db": 37.89332484308419,
+        "psnr_outside_db": 40.23006739271244
+      }
+    },
+    {
+      "index": 86,
+      "path": "Training/notumor/Tr-no_0020.jpg",
+      "roi_fraction": 0.5880550692344422,
+      "K-Means": {
+        "ssim": 0.9532207425960211,
+        "pixel_sha256": "8bf75d78dd8e2eb74df3ad32f8d6e86704ee63c9dab833278f88fe8cc2415582",
+        "psnr_inside_db": 33.50875947843048,
+        "psnr_outside_db": 37.01092014975633
+      },
+      "ROI K-Means": {
+        "ssim": 0.9859378906878739,
+        "pixel_sha256": "5532d67148e1fd7518cfbcfd896d42c1e979c14fbe1169165e68e006df029885",
+        "psnr_inside_db": 39.04431754913531,
+        "psnr_outside_db": 38.820260527989944
+      }
+    },
+    {
+      "index": 87,
+      "path": "Training/pituitary/Tr-pi_0020.jpg",
+      "roi_fraction": 0.5133705139160156,
+      "K-Means": {
+        "ssim": 0.8549639421501793,
+        "pixel_sha256": "580980371d54e30ecabcb4dc2b9dbe11b237b7b7c74acf84f831ca03eb5f9b7b",
+        "psnr_inside_db": 28.721592844778407,
+        "psnr_outside_db": 35.441605238730844
+      },
+      "ROI K-Means": {
+        "ssim": 0.9459112850008852,
+        "pixel_sha256": "c7c83ab53fb400b0976e4a4cfaa1e2f5b9217faad8ac0cec7c12e6c374ab2053",
+        "psnr_inside_db": 36.57891283220447,
+        "psnr_outside_db": 37.01332126894607
+      }
+    },
+    {
+      "index": 88,
+      "path": "Testing/glioma/Te-gl_0021.jpg",
+      "roi_fraction": 0.38507843017578125,
+      "K-Means": {
+        "ssim": 0.9239300098661195,
+        "pixel_sha256": "89680e295d71eeb241944d9a0ed5c39b6f80cde6c54d38154aecb3474ef41e9e",
+        "psnr_inside_db": 28.180243999573413,
+        "psnr_outside_db": 43.5844853416493
+      },
+      "ROI K-Means": {
+        "ssim": 0.9805300825380404,
+        "pixel_sha256": "498dde80a1e7dd651edf3abb6265e9d3c8f7085d32f245363063b95c42a3e381",
+        "psnr_inside_db": 34.172864433875866,
+        "psnr_outside_db": 46.20318383067365
+      }
+    },
+    {
+      "index": 89,
+      "path": "Testing/meningioma/Te-me_0021.jpg",
+      "roi_fraction": 0.30684347449053334,
+      "K-Means": {
+        "ssim": 0.8852271127632146,
+        "pixel_sha256": "92282f32f13aba0223b3794c8c7625b26fcdab3985645465e86f5591cc89c70c",
+        "psnr_inside_db": 30.57714336092001,
+        "psnr_outside_db": 32.18603450997294
+      },
+      "ROI K-Means": {
+        "ssim": 0.9320606669306291,
+        "pixel_sha256": "25e1050212e466833e2fb27f9139a696125a4ae1d81cc60f2e0a5e58aac28e7a",
+        "psnr_inside_db": 40.45632349738942,
+        "psnr_outside_db": 33.57579635653159
+      }
+    },
+    {
+      "index": 90,
+      "path": "Testing/notumor/Te-no_0021.jpg",
+      "roi_fraction": 0.38863819796023186,
+      "K-Means": {
+        "ssim": 0.9564368985130991,
+        "pixel_sha256": "be907f5b6155fed89488ecfdbc77b877402fc2565d12371183e20730963a70bc",
+        "psnr_inside_db": 29.284100617085386,
+        "psnr_outside_db": 42.86025924321612
+      },
+      "ROI K-Means": {
+        "ssim": 0.9927823395533307,
+        "pixel_sha256": "5c6a9095ec17a4e1a27ea9e3a5dfdf14de40694860841861b1c0f3e540c5fb63",
+        "psnr_inside_db": 39.13189592101347,
+        "psnr_outside_db": 43.31069878121003
+      }
+    },
+    {
+      "index": 91,
+      "path": "Testing/pituitary/Te-pi_0021.jpg",
+      "roi_fraction": 0.46035003662109375,
+      "K-Means": {
+        "ssim": 0.9164380449941808,
+        "pixel_sha256": "38be5d3b47e52bec82149c0fe41d6a35c99c3ddf78531c973353ea91983897dc",
+        "psnr_inside_db": 29.663771469978837,
+        "psnr_outside_db": 38.60289635907728
+      },
+      "ROI K-Means": {
+        "ssim": 0.9703304607648155,
+        "pixel_sha256": "238363b0456acd267d930cd02105d95ccffd4c3e912c36e3d44ec4a54dbe329f",
+        "psnr_inside_db": 38.233243412554366,
+        "psnr_outside_db": 40.738382545448815
+      }
+    },
+    {
+      "index": 92,
+      "path": "Training/glioma/Tr-gl_0021.jpg",
+      "roi_fraction": 0.3904991149902344,
+      "K-Means": {
+        "ssim": 0.9053594091168488,
+        "pixel_sha256": "b381af0d713c3432a2ad8efd7cbc12ef9752182f9c9990cc2e587ee6db7f7156",
+        "psnr_inside_db": 28.12211682441046,
+        "psnr_outside_db": 40.21323686972948
+      },
+      "ROI K-Means": {
+        "ssim": 0.9506851108794819,
+        "pixel_sha256": "60fc2253c2bb5e3e577d9f63678cf62fa323f9e64181d3cfc08ae61c34153234",
+        "psnr_inside_db": 32.69220492522683,
+        "psnr_outside_db": 40.79961767848249
+      }
+    },
+    {
+      "index": 93,
+      "path": "Training/meningioma/Tr-me_0021.jpg",
+      "roi_fraction": 0.2821235656738281,
+      "K-Means": {
+        "ssim": 0.9279014605490107,
+        "pixel_sha256": "652bd99db14c8a3e02b6481158ee15a7ec9c50c2020e316a5da87506e9ea2576",
+        "psnr_inside_db": 28.717486134515838,
+        "psnr_outside_db": 41.21628263720076
+      },
+      "ROI K-Means": {
+        "ssim": 0.9718256293145943,
+        "pixel_sha256": "48161f5727ae9315376513e8fa2d0ddaa507a7d59fbf638c13f70c2129114de2",
+        "psnr_inside_db": 37.85057509563975,
+        "psnr_outside_db": 42.1218794422736
+      }
+    },
+    {
+      "index": 94,
+      "path": "Training/notumor/Tr-no_0021.jpg",
+      "roi_fraction": 0.31868999435240963,
+      "K-Means": {
+        "ssim": 0.8426904713408518,
+        "pixel_sha256": "35a7cb7dd0c4c18bddcfb47cd276c56370314582df1f8b4d3bc46300177a570c",
+        "psnr_inside_db": 28.59776524696246,
+        "psnr_outside_db": 34.781442871117385
+      },
+      "ROI K-Means": {
+        "ssim": 0.9143579280547024,
+        "pixel_sha256": "ca6d772a726eaab26b38fc7e2212f61701266b995882fe9211e8d7ab703166d2",
+        "psnr_inside_db": 37.52918451378615,
+        "psnr_outside_db": 34.49917213713618
+      }
+    },
+    {
+      "index": 95,
+      "path": "Training/pituitary/Tr-pi_0021.jpg",
+      "roi_fraction": 0.608978271484375,
+      "K-Means": {
+        "ssim": 0.8617472221337917,
+        "pixel_sha256": "577e7bb74dbd1fa82be1984adda2a5602a3e03facfbca74857d78a6da60cda2b",
+        "psnr_inside_db": 27.764150358528227,
+        "psnr_outside_db": 35.95589483675533
+      },
+      "ROI K-Means": {
+        "ssim": 0.945590647171876,
+        "pixel_sha256": "1c30379ba94702f337cf5fb3563aa2214697d570b38821fd353a073cf63976fc",
+        "psnr_inside_db": 35.200679384442296,
+        "psnr_outside_db": 36.34445976232886
+      }
+    },
+    {
+      "index": 96,
+      "path": "Testing/glioma/Te-gl_0022.jpg",
+      "roi_fraction": 0.34317779541015625,
+      "K-Means": {
+        "ssim": 0.8642806264674908,
+        "pixel_sha256": "aedc608d0c5fa80467c9764e0584f2b341859c91732274f02b3b57fa77cf5d5c",
+        "psnr_inside_db": 31.58739350092029,
+        "psnr_outside_db": 39.26517051962196
+      },
+      "ROI K-Means": {
+        "ssim": 0.9752231211596105,
+        "pixel_sha256": "d0ca330df65849125c8f79059e680c337773a1db10004468090e7e884e309597",
+        "psnr_inside_db": 37.25628744550275,
+        "psnr_outside_db": 43.1664459295894
+      }
+    },
+    {
+      "index": 97,
+      "path": "Testing/meningioma/Te-me_0022.jpg",
+      "roi_fraction": 0.2934121662220299,
+      "K-Means": {
+        "ssim": 0.88029186830143,
+        "pixel_sha256": "f313d404c355ae3686f74cff2edec2e7d68a9b4046629f55bc2e94901dd0b958",
+        "psnr_inside_db": 24.85034752431341,
+        "psnr_outside_db": 31.590512079303746
+      },
+      "ROI K-Means": {
+        "ssim": 0.9068144383043444,
+        "pixel_sha256": "ac5fe3f24bfb3aa92fe3fa9132d3a5958a2b834a0c44b5ce558ad9f4f2b80ada",
+        "psnr_inside_db": 40.18751315434791,
+        "psnr_outside_db": 29.68255696713622
+      }
+    },
+    {
+      "index": 98,
+      "path": "Testing/notumor/Te-no_0022.jpg",
+      "roi_fraction": 0.41876095850379896,
+      "K-Means": {
+        "ssim": 0.8721557331991776,
+        "pixel_sha256": "b518222a3f04ef4bb1c1b4357cd0764859ae9103183894e204c99721e123111d",
+        "psnr_inside_db": 22.768241650188543,
+        "psnr_outside_db": 38.767880556014916
+      },
+      "ROI K-Means": {
+        "ssim": 0.9773560760450384,
+        "pixel_sha256": "9e13cf811a7e971c4e73423f6267076453b37a34742fcb90f5d134811924d83b",
+        "psnr_inside_db": 37.30113438994289,
+        "psnr_outside_db": 39.442855571515544
+      }
+    },
+    {
+      "index": 99,
+      "path": "Testing/pituitary/Te-pi_0022.jpg",
+      "roi_fraction": 0.5062370300292969,
+      "K-Means": {
+        "ssim": 0.9152330170604964,
+        "pixel_sha256": "e07ad066ab38ea88530525ec49ec0692c88cd9a1fc9d05177ff4e760bba57ad7",
+        "psnr_inside_db": 29.836812088188672,
+        "psnr_outside_db": 41.32338924956362
+      },
+      "ROI K-Means": {
+        "ssim": 0.9658030099898154,
+        "pixel_sha256": "47fbe38c929f20e678ce0b96852896af0e9b45bf5e0d98a08202ac2fbc2feca4",
+        "psnr_inside_db": 34.19570118242034,
+        "psnr_outside_db": 41.4146814450179
+      }
+    }
+  ]
+}

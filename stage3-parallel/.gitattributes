@@ -1,0 +1,3 @@
+*.py -text
+scripts/*.py -text
+evidence/*.json -text

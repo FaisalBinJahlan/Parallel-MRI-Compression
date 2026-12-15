@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+dataset_subset/
+brain-tumor-mri-dataset/
+benchmark_results/
+baselines/
+/stage3-parallel/results/
+*.log

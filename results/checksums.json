@@ -1,0 +1,10 @@
+{
+  "data/approved_baseline.json": "7c659dbf6bac111d229dadd385e96485435e74aaf8723ea8a18ce2061ac42650",
+  "data/dimensions.json": "8207f07b5020b37554830dc9ca477bc9ba73612575126eddba62432d704bdf44",
+  "data/hardware.json": "7928a8b8fc42255e84d5f72f7ebcf025af7edf21c04f4fd96005d19d66a9f421",
+  "data/quality_replay.json": "bf0135a9ccb3119b49a7421b2a03c3ab26e7dd2ae2ed1eb6aae1a3114943ca45",
+  "data/suite_totals.json": "81ebabd343ecf43c1f1a2001026cbce83e8c5b0dea00bf03f5c670ec2a847de1",
+  "data/summary.json": "b851d656caad881337e1923e5b4455c8e127e2dcc27101a152194422501c55aa",
+  "data/trials.json": "816a538fe712925c77cc06f9266a0dc006a0eda08ef61739a93df0f82dd6e352",
+  "data/validation.json": "7ec98fd79ba2596a8180abc74b533a35cf6ccf8b11e04ecc3d8c5225dde5caa3"
+}

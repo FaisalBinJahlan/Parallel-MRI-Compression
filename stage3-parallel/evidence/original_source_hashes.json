@@ -1,0 +1,7 @@
+{
+  "benchmark_sequential.py": "8fc83301cdb32fdfa5c69ccfd877eb02c98eb5b1a0e64b462f4c3acb1185af03",
+  "scripts/huffman_coding.py": "d4e8eea2325601d93457f61eb5d9380c45f2e7014008ca4eb01ea56acd6f3ccf",
+  "scripts/kmeans_compression.py": "401ad85e7c077ce917999d1dbd377a9e69df43e4e32a67ec85539153acc72c3c",
+  "scripts/rle_compression.py": "dabf86ea8b110aefab1b77d7fd3668077002340793e906d3a8599b806512023e",
+  "scripts/roi_compression.py": "b404647dba9f905acb82e75fb64e93696e825bb07a6f1777d43325356ebdf9ba"
+}

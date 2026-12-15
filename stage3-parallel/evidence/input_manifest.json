@@ -1,0 +1,502 @@
+[
+  {
+    "index": 0,
+    "path": "Testing/glioma/Te-gl_0010.jpg",
+    "sha256": "a99b7a1c0a8281a6bc844d3cb7a3581458fb37fd5b7af7279c5e201e89f03c60"
+  },
+  {
+    "index": 1,
+    "path": "Testing/meningioma/Te-me_0010.jpg",
+    "sha256": "86847c6a4729a4b19bf1b3f58905c68812c6f75ea680c0ccb1621b94e165d16f"
+  },
+  {
+    "index": 2,
+    "path": "Testing/notumor/Te-no_0010.jpg",
+    "sha256": "0d68dc0d87d099ad046fac3ec1359db1561e1c5d45a43e7c91e02a9f2f393df8"
+  },
+  {
+    "index": 3,
+    "path": "Testing/pituitary/Te-pi_0010.jpg",
+    "sha256": "52e449fe6598d1539378cc4442bd5589ed6e5706a1f00bf068bb84fcacef6469"
+  },
+  {
+    "index": 4,
+    "path": "Training/glioma/Tr-gl_0010.jpg",
+    "sha256": "81e9fe962fd5d9d395e58136c220c68e3a184559ac4e72227e23a5c9ec80dc48"
+  },
+  {
+    "index": 5,
+    "path": "Training/meningioma/Tr-me_0010.jpg",
+    "sha256": "b2a35871156e8f7f1ee5f0e52537b219776da7a6f396d72aafa2926b15988e07"
+  },
+  {
+    "index": 6,
+    "path": "Training/notumor/Tr-no_0010.jpg",
+    "sha256": "857a5c89de61db4c33f5ce63b5a1aa20d936d6aaa7fe6022e286eb5f3d62d8bd"
+  },
+  {
+    "index": 7,
+    "path": "Training/pituitary/Tr-pi_0010.jpg",
+    "sha256": "9a63b51d98fb7d5aa1def8ef432cbed62796a6db95de5a04b1e6ea6e425645b4"
+  },
+  {
+    "index": 8,
+    "path": "Testing/glioma/Te-gl_0011.jpg",
+    "sha256": "2582dc2998a76c37ca78d3f82baace12065ffd1fa72c2e4864d756d30bd4eef7"
+  },
+  {
+    "index": 9,
+    "path": "Testing/meningioma/Te-me_0011.jpg",
+    "sha256": "0b2a2b578be6b8a5a897047a580f4c331a4ce7999585866bb41e22e46c536cd2"
+  },
+  {
+    "index": 10,
+    "path": "Testing/notumor/Te-no_0011.jpg",
+    "sha256": "136e27954eca1b7b887f3700f412b2c531153938a0d721d1557a94c3362497c2"
+  },
+  {
+    "index": 11,
+    "path": "Testing/pituitary/Te-pi_0011.jpg",
+    "sha256": "18fcd943c6a08991f9712ed6c189d48c6a26e702a30d5f93696fc577c8ad7b8b"
+  },
+  {
+    "index": 12,
+    "path": "Training/glioma/Tr-gl_0011.jpg",
+    "sha256": "6afa32ba6a1ef582cc869d8cae9a582ec8ccdde307ce923a7bee83f705a9d235"
+  },
+  {
+    "index": 13,
+    "path": "Training/meningioma/Tr-me_0011.jpg",
+    "sha256": "d61f1435ba07e53a2f1db1be64b0786482863da3730c2f8bb75545d9acf0304e"
+  },
+  {
+    "index": 14,
+    "path": "Training/notumor/Tr-no_0011.jpg",
+    "sha256": "c1bf41ddb56396fd0e74b2eb7212c96a6a915ee86737c060c9db8e1439ff0390"
+  },
+  {
+    "index": 15,
+    "path": "Training/pituitary/Tr-pi_0011.jpg",
+    "sha256": "3527efa9cede765cf98fd0b1978b48b39738bf199d4eb9b7055b03ccc9419a41"
+  },
+  {
+    "index": 16,
+    "path": "Testing/glioma/Te-gl_0012.jpg",
+    "sha256": "d3919a620ad5aee91a2f2991fcb5c4c6d21fc30aafca09cc8e9768bc0dc10f28"
+  },
+  {
+    "index": 17,
+    "path": "Testing/meningioma/Te-me_0012.jpg",
+    "sha256": "41bc0c7b4079d2fa8df7b97827a1d9fae68706e6c6457f43186d583da94c6df2"
+  },
+  {
+    "index": 18,
+    "path": "Testing/notumor/Te-no_0012.jpg",
+    "sha256": "d07ac7d4c62a45c3ca88e4b57cf485acd22b5d5f5e519110f769eb0cd9169d47"
+  },
+  {
+    "index": 19,
+    "path": "Testing/pituitary/Te-pi_0012.jpg",
+    "sha256": "03778458c3d82abe8d8321a33cb39174e167e0657a3f2c0226f0bd786356ed08"
+  },
+  {
+    "index": 20,
+    "path": "Training/glioma/Tr-gl_0012.jpg",
+    "sha256": "5c6227da4a215de8e9e292d38bef18ea26feef4ee9d168aa9221c7d5c69563ae"
+  },
+  {
+    "index": 21,
+    "path": "Training/meningioma/Tr-me_0012.jpg",
+    "sha256": "79d4af9b81f91700b97b92a54ffd5fc6ef40af3a4f484b1ae9305657437048c2"
+  },
+  {
+    "index": 22,
+    "path": "Training/notumor/Tr-no_0012.jpg",
+    "sha256": "c1bf41ddb56396fd0e74b2eb7212c96a6a915ee86737c060c9db8e1439ff0390"
+  },
+  {
+    "index": 23,
+    "path": "Training/pituitary/Tr-pi_0012.jpg",
+    "sha256": "6e8cc16bea89eef62eff38a84cc6cfabab1804172a48eb9e9a8a7844e68ba50b"
+  },
+  {
+    "index": 24,
+    "path": "Testing/glioma/Te-gl_0013.jpg",
+    "sha256": "008f7fea9cbb6d61aa406db657479bf8437355ffff3b894a807c8d7b81d7e628"
+  },
+  {
+    "index": 25,
+    "path": "Testing/meningioma/Te-me_0013.jpg",
+    "sha256": "80954652d15d172bfeddcc5cfbfef504b221e9c5378bbb195a06b2b6c486ce3f"
+  },
+  {
+    "index": 26,
+    "path": "Testing/notumor/Te-no_0013.jpg",
+    "sha256": "7a3fac9104743aa9ecd56374dafb71c6b8084ace9b13e4cb7b881f198a4bb479"
+  },
+  {
+    "index": 27,
+    "path": "Testing/pituitary/Te-pi_0013.jpg",
+    "sha256": "5d7bda7d1708d7fa99d8803b3f7618526c8ab05cce97cc86b72d9a62a70a51a4"
+  },
+  {
+    "index": 28,
+    "path": "Training/glioma/Tr-gl_0013.jpg",
+    "sha256": "5e4bf9549dd0b305f5475030d80d4263f383cb1f852f8a2d4f9352e35bb9a9ce"
+  },
+  {
+    "index": 29,
+    "path": "Training/meningioma/Tr-me_0013.jpg",
+    "sha256": "8693a1c585c6869c75d731a5acef6980cb34a2d11426401a73690f5ef9ac3aef"
+  },
+  {
+    "index": 30,
+    "path": "Training/notumor/Tr-no_0013.jpg",
+    "sha256": "dc811fda9f7bc3506f21d4094da84c5e3a81d3878b28967b830536fda342a33e"
+  },
+  {
+    "index": 31,
+    "path": "Training/pituitary/Tr-pi_0013.jpg",
+    "sha256": "8a52c45a4b3561782cb59cbe55e16d6de30ebe13ee52dc9d3c1a0ad9f67502f1"
+  },
+  {
+    "index": 32,
+    "path": "Testing/glioma/Te-gl_0014.jpg",
+    "sha256": "6864a3e2f7406bdef32f33aecfeeb19b0a5fe0ac92a6f7b09be01c2ddc255278"
+  },
+  {
+    "index": 33,
+    "path": "Testing/meningioma/Te-me_0014.jpg",
+    "sha256": "d67f68d2257405011a6a15401261406f7cbf7449bf0112491c14ceef50fcd73f"
+  },
+  {
+    "index": 34,
+    "path": "Testing/notumor/Te-no_0014.jpg",
+    "sha256": "1cc081e753d825a7a043b7968fa48c166d3518426790468025d6674794791327"
+  },
+  {
+    "index": 35,
+    "path": "Testing/pituitary/Te-pi_0014.jpg",
+    "sha256": "5c82cb4942ffc799e697fa294c42a3f102a252c079648c61388d7a08a9282fa7"
+  },
+  {
+    "index": 36,
+    "path": "Training/glioma/Tr-gl_0014.jpg",
+    "sha256": "3830fa89186bf90b1034b657898b56e4ee2416eaf9bf7c6c79084efde5ae4147"
+  },
+  {
+    "index": 37,
+    "path": "Training/meningioma/Tr-me_0014.jpg",
+    "sha256": "7b65b5bf288471ceae7c38bf1394928bb8fafdc99d23c28fd2585e86611dbc36"
+  },
+  {
+    "index": 38,
+    "path": "Training/notumor/Tr-no_0014.jpg",
+    "sha256": "dc811fda9f7bc3506f21d4094da84c5e3a81d3878b28967b830536fda342a33e"
+  },
+  {
+    "index": 39,
+    "path": "Training/pituitary/Tr-pi_0014.jpg",
+    "sha256": "5072337e7f907af73f212ad03ff574dd4839d87afa68c62dfe999b812e313cb8"
+  },
+  {
+    "index": 40,
+    "path": "Testing/glioma/Te-gl_0015.jpg",
+    "sha256": "2d33e035b533d94e310dce9c7925ede0fc88b85796079304e3da37a2e9ce0326"
+  },
+  {
+    "index": 41,
+    "path": "Testing/meningioma/Te-me_0015.jpg",
+    "sha256": "8af45389729b1c164ceb212484e338aa6981922aaf14c78afc1d28762b19b2c9"
+  },
+  {
+    "index": 42,
+    "path": "Testing/notumor/Te-no_0015.jpg",
+    "sha256": "0ac00682257258ee21f7c81af7bc22efbbbb4385e67e4d005f2000ad3b85561b"
+  },
+  {
+    "index": 43,
+    "path": "Testing/pituitary/Te-pi_0015.jpg",
+    "sha256": "b68c0e882d51fba50551bd3fa2e9745bf5e276318f06d92d02e465412481a54d"
+  },
+  {
+    "index": 44,
+    "path": "Training/glioma/Tr-gl_0015.jpg",
+    "sha256": "56405c10517d5ff97ded43ff3d2b07e0b5a7a62cb7bc4c8b148e4dd9e662c2cd"
+  },
+  {
+    "index": 45,
+    "path": "Training/meningioma/Tr-me_0015.jpg",
+    "sha256": "a95bab2d0c518d9e5bfcda94d551da5708b54834b6ea508d9709fef332abbbb8"
+  },
+  {
+    "index": 46,
+    "path": "Training/notumor/Tr-no_0015.jpg",
+    "sha256": "6296fc94ca1dba543a77ac0312ae4eda86053a44d81a9151e77e1e6b90bd91d3"
+  },
+  {
+    "index": 47,
+    "path": "Training/pituitary/Tr-pi_0015.jpg",
+    "sha256": "cbf0c6e83823bb9deca10e8df22caa30990ff5c1638d2808ed648deacfcd75e4"
+  },
+  {
+    "index": 48,
+    "path": "Testing/glioma/Te-gl_0016.jpg",
+    "sha256": "085a411f8f51f72f45fb4f3452e62a43e31c74bbcfe5404bff529ebfe0218e59"
+  },
+  {
+    "index": 49,
+    "path": "Testing/meningioma/Te-me_0016.jpg",
+    "sha256": "fb2b0e33367c6b46c5aee62ff7fa335a1cd7f185792e84090f8a62e722d91d8b"
+  },
+  {
+    "index": 50,
+    "path": "Testing/notumor/Te-no_0016.jpg",
+    "sha256": "9cb0bd6ba354991ae933b55af58ca040f3b8db01add876aba09159d7badd3599"
+  },
+  {
+    "index": 51,
+    "path": "Testing/pituitary/Te-pi_0016.jpg",
+    "sha256": "a14429678c724a789051707131286ff4954dd1c2669a8035584ef87b35ce66cc"
+  },
+  {
+    "index": 52,
+    "path": "Training/glioma/Tr-gl_0016.jpg",
+    "sha256": "1b1df8c2b4e4eced7e40cf9d04dde675e894072b17d49ecb1f59b773a91276e3"
+  },
+  {
+    "index": 53,
+    "path": "Training/meningioma/Tr-me_0016.jpg",
+    "sha256": "c6f2d09f007c950bea3adc4298d5aedfe60187beafe26df9120fece18915d583"
+  },
+  {
+    "index": 54,
+    "path": "Training/notumor/Tr-no_0016.jpg",
+    "sha256": "fb32f456cca40bf1867369a4abcae84ff15d634bc56637a568d09449114f95ae"
+  },
+  {
+    "index": 55,
+    "path": "Training/pituitary/Tr-pi_0016.jpg",
+    "sha256": "fbb38b463f3ff26342118aebac5e0ecd1e7b6cb2951f98ea7263cbc44a4c2a5d"
+  },
+  {
+    "index": 56,
+    "path": "Testing/glioma/Te-gl_0017.jpg",
+    "sha256": "8faa1956f6c3e58ca9911d98e453692128bb99c49abb2216ede151e46b1c631b"
+  },
+  {
+    "index": 57,
+    "path": "Testing/meningioma/Te-me_0017.jpg",
+    "sha256": "d122fa995de9d5266344d97c7e2d6973210911f4c8e549575c873b82aee3ae2a"
+  },
+  {
+    "index": 58,
+    "path": "Testing/notumor/Te-no_0017.jpg",
+    "sha256": "39c0884fa9dfa4bf3e2464f41480e240ad7db4eded8a5b1ced54c772956746e1"
+  },
+  {
+    "index": 59,
+    "path": "Testing/pituitary/Te-pi_0017.jpg",
+    "sha256": "f8a7798ba87ed122f3dc2f62f5f207264140f22bc729fd554c0d1ff905841e96"
+  },
+  {
+    "index": 60,
+    "path": "Training/glioma/Tr-gl_0017.jpg",
+    "sha256": "849d55bbe3f1dc7dd1b0c65a051152b493dee5784225c0ddf164dda00ede02dc"
+  },
+  {
+    "index": 61,
+    "path": "Training/meningioma/Tr-me_0017.jpg",
+    "sha256": "8f88573bb9b2e3db7f1b5afcb6a351cb7892ca6053c328f31b4d7c662102a6f6"
+  },
+  {
+    "index": 62,
+    "path": "Training/notumor/Tr-no_0017.jpg",
+    "sha256": "24d874e516a3da5ce8ada80135a0a62c8474538f72f098ad9d3e7ff794595f35"
+  },
+  {
+    "index": 63,
+    "path": "Training/pituitary/Tr-pi_0017.jpg",
+    "sha256": "612883797d661e00d1de5b584acd319684e96e687aec5182fec5021c1d2debf6"
+  },
+  {
+    "index": 64,
+    "path": "Testing/glioma/Te-gl_0018.jpg",
+    "sha256": "a34ca7ca37c4cf5832f566fa434d8f37183b4e828b28b2141ff9d921ec843a1a"
+  },
+  {
+    "index": 65,
+    "path": "Testing/meningioma/Te-me_0018.jpg",
+    "sha256": "5bf68ff9f2e5036539b29f1b87ef5df6f1314ab89ae7fe6d180efaec6394bd5e"
+  },
+  {
+    "index": 66,
+    "path": "Testing/notumor/Te-no_0018.jpg",
+    "sha256": "4f3c00ef520660295576c472a0cafc9f1bb400d736b352b736966af08bf09235"
+  },
+  {
+    "index": 67,
+    "path": "Testing/pituitary/Te-pi_0018.jpg",
+    "sha256": "09b6d670376015de38a4bf375022757440c8888b1ffd7588cb3a48aabdebe4de"
+  },
+  {
+    "index": 68,
+    "path": "Training/glioma/Tr-gl_0018.jpg",
+    "sha256": "3833c403ef39aa58acf74ad5ec5425a2bf2a2b6e6ee0823b8913d68a21e316bf"
+  },
+  {
+    "index": 69,
+    "path": "Training/meningioma/Tr-me_0018.jpg",
+    "sha256": "80c7bc3cb769d96b6974160f1fff584b1dbf696f0f23e8e6ed57345f1b527719"
+  },
+  {
+    "index": 70,
+    "path": "Training/notumor/Tr-no_0018.jpg",
+    "sha256": "3fcd47df13022dff9310847e66344a301655fc62a565598336433f9c098e5074"
+  },
+  {
+    "index": 71,
+    "path": "Training/pituitary/Tr-pi_0018.jpg",
+    "sha256": "a2c4b5ea7da50e7be24713b8de8a5533887eae285785fdc3e2bb80c4de367dca"
+  },
+  {
+    "index": 72,
+    "path": "Testing/glioma/Te-gl_0019.jpg",
+    "sha256": "4e8198dde883bcdd41bc1b5ce936ff79eb3a8cfcb8827bcadd9c327e4de232e5"
+  },
+  {
+    "index": 73,
+    "path": "Testing/meningioma/Te-me_0019.jpg",
+    "sha256": "6f41b1588a32f33ec72b5d3a277d2a84a3bbc7b030b50dd54b3733f75653e926"
+  },
+  {
+    "index": 74,
+    "path": "Testing/notumor/Te-no_0019.jpg",
+    "sha256": "7b73d6019deb1482bc5fb7027f12719bea983c8eb0b0c0f3e95feb61c90fafb3"
+  },
+  {
+    "index": 75,
+    "path": "Testing/pituitary/Te-pi_0019.jpg",
+    "sha256": "c627a4d72891adc77c9e470168d78029dd589b011b1b4075f4581efc0328025d"
+  },
+  {
+    "index": 76,
+    "path": "Training/glioma/Tr-gl_0019.jpg",
+    "sha256": "50f5fb7d7114a9405ec48fd0efc10362d3a6807555446d69aaeb60b5909a0666"
+  },
+  {
+    "index": 77,
+    "path": "Training/meningioma/Tr-me_0019.jpg",
+    "sha256": "97fd4eb9c0e1947bdbb15be3c79f58a5d1dc2ef10b7db12de4bfd8111bf64e2d"
+  },
+  {
+    "index": 78,
+    "path": "Training/notumor/Tr-no_0019.jpg",
+    "sha256": "7ed6a811bd909ad0ff886e4f72f0a05f58e63cdfd2cc7284a7bf08c83089c6cb"
+  },
+  {
+    "index": 79,
+    "path": "Training/pituitary/Tr-pi_0019.jpg",
+    "sha256": "6202045c980db4efd0747cf0ff62880374c25d24a1b528d35ee8815744ff432f"
+  },
+  {
+    "index": 80,
+    "path": "Testing/glioma/Te-gl_0020.jpg",
+    "sha256": "371efa5163a69805d5a3a83c00b03169a5337d8ab6164d8ed0c7017579dfa9c0"
+  },
+  {
+    "index": 81,
+    "path": "Testing/meningioma/Te-me_0020.jpg",
+    "sha256": "ea3bd80a786c4d44d3ed6c16fdcfd829fa7045d0227c623dc3ee1ef86f7adb39"
+  },
+  {
+    "index": 82,
+    "path": "Testing/notumor/Te-no_0020.jpg",
+    "sha256": "6d8670086cd3782e77ddb604d6f5803400640420236b3af98f3874ee86e7b476"
+  },
+  {
+    "index": 83,
+    "path": "Testing/pituitary/Te-pi_0020.jpg",
+    "sha256": "952588620494092d634c5caaec91c856d0ea9dc8af3b0b2c6001372b9c234c44"
+  },
+  {
+    "index": 84,
+    "path": "Training/glioma/Tr-gl_0020.jpg",
+    "sha256": "d4d7eb03b8a953c7219ad3702151fd072d64957f5c4590550448e36c935784c8"
+  },
+  {
+    "index": 85,
+    "path": "Training/meningioma/Tr-me_0020.jpg",
+    "sha256": "52488776ac119d52a7bae9df8a73d9e0ce5327faa148d917f512bab8f1ea1afb"
+  },
+  {
+    "index": 86,
+    "path": "Training/notumor/Tr-no_0020.jpg",
+    "sha256": "fa0c1c4fb6eabf57c61ae1afd2f24efd5aa69d47a6df7d468579cdee91a86c8a"
+  },
+  {
+    "index": 87,
+    "path": "Training/pituitary/Tr-pi_0020.jpg",
+    "sha256": "22bf65b401d7b758e57010661ff40da7a18a6342bf870f98bbfa877af3f5d023"
+  },
+  {
+    "index": 88,
+    "path": "Testing/glioma/Te-gl_0021.jpg",
+    "sha256": "91e2aee97ba4249a173a8da29709dda1a74b525eb4d973ab4526bed1a953beff"
+  },
+  {
+    "index": 89,
+    "path": "Testing/meningioma/Te-me_0021.jpg",
+    "sha256": "065838e8c921af9cd741387fc62a1caf696e46c11fe15ac6ef95982cc9b74dee"
+  },
+  {
+    "index": 90,
+    "path": "Testing/notumor/Te-no_0021.jpg",
+    "sha256": "9d338079dd3288665657816ebeec6ada298761e0ff9f4c22a59f05c46768db14"
+  },
+  {
+    "index": 91,
+    "path": "Testing/pituitary/Te-pi_0021.jpg",
+    "sha256": "f4cba70913a9ee440210429ace9092907f9f1d572fc37b7679aa8753a9fbf05b"
+  },
+  {
+    "index": 92,
+    "path": "Training/glioma/Tr-gl_0021.jpg",
+    "sha256": "e720621b4ff394cba6c0930b5d3b0eed704a2c0e125d0f62710af388f69b40ae"
+  },
+  {
+    "index": 93,
+    "path": "Training/meningioma/Tr-me_0021.jpg",
+    "sha256": "f150486b35fdda2e5bb8e06d87dc90e638118ffd4ad480d87fb06030cc28c0e3"
+  },
+  {
+    "index": 94,
+    "path": "Training/notumor/Tr-no_0021.jpg",
+    "sha256": "68ca8d9c25994dca16189d114f6bc1f88dfd3614b34c5a1414fc328c374daa7c"
+  },
+  {
+    "index": 95,
+    "path": "Training/pituitary/Tr-pi_0021.jpg",
+    "sha256": "eb32825f129c509cabcb331ac2191a12850771eb5ae0ab048f1e7a30382c841c"
+  },
+  {
+    "index": 96,
+    "path": "Testing/glioma/Te-gl_0022.jpg",
+    "sha256": "fdba94b356e4831716f85a4908bec395a0c8e52d785d042e52ef332fd708fd0f"
+  },
+  {
+    "index": 97,
+    "path": "Testing/meningioma/Te-me_0022.jpg",
+    "sha256": "790486755f0d3a02e2de284d3b28d5c238080836afad61cfbd60b8b8bf9820d8"
+  },
+  {
+    "index": 98,
+    "path": "Testing/notumor/Te-no_0022.jpg",
+    "sha256": "f2d9f0979df98ce2e4aab669d3c141ca02ebce9eb15775267bfd6d4eae2a7d7f"
+  },
+  {
+    "index": 99,
+    "path": "Testing/pituitary/Te-pi_0022.jpg",
+    "sha256": "df24e2a120109df9c7a083742c6ffff843d725e9478d6b93f512b31360c8685c"
+  }
+]

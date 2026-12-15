@@ -1,0 +1,22 @@
+name: Verify source and public benchmark data
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify reference source hashes and syntax
+        run: python -B stage3-parallel/check_sources.py
+      - name: Recalculate reported benchmark results
+        run: python -B results/verify_results.py

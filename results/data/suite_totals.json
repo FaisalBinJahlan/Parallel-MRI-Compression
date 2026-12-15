@@ -1,0 +1,1202 @@
+[
+  {
+    "member": "Member 01",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 48.328722433497504,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 35.869552699538566,
+    "pool_scaling": 1.3473466713767863,
+    "pool_efficiency_pct": 67.36733356883931,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 29.00320366707941,
+    "pool_scaling": 1.66632358922314,
+    "pool_efficiency_pct": 41.6580897305785,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 27.244754899603624,
+    "pool_scaling": 1.7738725347901965,
+    "pool_efficiency_pct": 22.173406684877456,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 154.76974053339413,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 85.08061453389625,
+    "pool_scaling": 1.819095235516119,
+    "pool_efficiency_pct": 90.95476177580595,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 66.0898384001727,
+    "pool_scaling": 2.3418084274357933,
+    "pool_efficiency_pct": 58.54521068589483,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 57.269905366934836,
+    "pool_scaling": 2.702461956969663,
+    "pool_efficiency_pct": 33.78077446212079,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 01",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 248.49494076613337,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 1.0843279109395958,
+    "approved_efficiency_pct": 108.43279109395958
+  },
+  {
+    "member": "Member 01",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 165.19528276628503,
+    "pool_scaling": 1.504249616604967,
+    "pool_efficiency_pct": 75.21248083024835,
+    "approved_speedup": 1.6310998443049518,
+    "approved_efficiency_pct": 81.5549922152476
+  },
+  {
+    "member": "Member 01",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 127.5213489998132,
+    "pool_scaling": 1.9486536389016507,
+    "pool_efficiency_pct": 48.71634097254127,
+    "approved_speedup": 2.1129795294150684,
+    "approved_efficiency_pct": 52.82448823537671
+  },
+  {
+    "member": "Member 01",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 106.79155926623692,
+    "pool_scaling": 2.326915558434937,
+    "pool_efficiency_pct": 29.08644448043671,
+    "approved_speedup": 2.5231394864105985,
+    "approved_efficiency_pct": 31.53924358013248
+  },
+  {
+    "member": "Member 02",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 24.22521483333327,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 13.839993866666646,
+    "pool_scaling": 1.7503775700131792,
+    "pool_efficiency_pct": 87.51887850065896,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 9.756770866666633,
+    "pool_scaling": 2.482913165061314,
+    "pool_efficiency_pct": 62.072829126532845,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 7.828762400000055,
+    "pool_scaling": 3.0943862638279964,
+    "pool_efficiency_pct": 38.67982829784996,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 64.72910776666657,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 35.85776986666664,
+    "pool_scaling": 1.8051626748499694,
+    "pool_efficiency_pct": 90.25813374249847,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 22.351263866666596,
+    "pool_scaling": 2.8959931819873455,
+    "pool_efficiency_pct": 72.39982954968363,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 14.891012299999943,
+    "pool_scaling": 4.346857450830715,
+    "pool_efficiency_pct": 54.335718135383935,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 02",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 126.69748176666677,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 0.9603979361175683,
+    "approved_efficiency_pct": 96.03979361175683
+  },
+  {
+    "member": "Member 02",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 68.71773036666663,
+    "pool_scaling": 1.843737869260664,
+    "pool_efficiency_pct": 92.1868934630332,
+    "approved_speedup": 1.770722044379745,
+    "approved_efficiency_pct": 88.53610221898724
+  },
+  {
+    "member": "Member 02",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 42.93916260000003,
+    "pool_scaling": 2.9506276810034175,
+    "pool_efficiency_pct": 73.76569202508544,
+    "approved_speedup": 2.833776735087049,
+    "approved_efficiency_pct": 70.84441837717623
+  },
+  {
+    "member": "Member 02",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 32.1838546333333,
+    "pool_scaling": 3.936678288232271,
+    "pool_efficiency_pct": 49.20847860290339,
+    "approved_speedup": 3.780777703177115,
+    "approved_efficiency_pct": 47.25972128971394
+  },
+  {
+    "member": "Member 03",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 29.58218329998878,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 17.313615433343028,
+    "pool_scaling": 1.7086080844223104,
+    "pool_efficiency_pct": 85.43040422111552,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 11.326762266665659,
+    "pool_scaling": 2.611706911784342,
+    "pool_efficiency_pct": 65.29267279460855,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 8.244140399988586,
+    "pool_scaling": 3.5882677713773212,
+    "pool_efficiency_pct": 44.85334714221651,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 79.09157573334717,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 43.682404533324494,
+    "pool_scaling": 1.8106049009506717,
+    "pool_efficiency_pct": 90.53024504753358,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 25.233039633341832,
+    "pool_scaling": 3.1344450324898245,
+    "pool_efficiency_pct": 78.36112581224562,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 16.82757246667461,
+    "pool_scaling": 4.700117969480175,
+    "pool_efficiency_pct": 58.751474618502186,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 03",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 154.6575115333156,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 1.1692092172390027,
+    "approved_efficiency_pct": 116.92092172390028
+  },
+  {
+    "member": "Member 03",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 85.39223936665319,
+    "pool_scaling": 1.8111424724353984,
+    "pool_efficiency_pct": 90.55712362176992,
+    "approved_speedup": 2.1176044725045045,
+    "approved_efficiency_pct": 105.88022362522523
+  },
+  {
+    "member": "Member 03",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 49.89952909999314,
+    "pool_scaling": 3.0993781769643367,
+    "pool_efficiency_pct": 77.48445442410842,
+    "approved_speedup": 3.62382153221612,
+    "approved_efficiency_pct": 90.595538305403
+  },
+  {
+    "member": "Member 03",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 32.948990999992624,
+    "pool_scaling": 4.6938466653910655,
+    "pool_efficiency_pct": 58.67308331738832,
+    "approved_speedup": 5.488088785481792,
+    "approved_efficiency_pct": 68.6011098185224
+  },
+  {
+    "member": "Member 04",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 32.42041746667625,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 20.782172499986093,
+    "pool_scaling": 1.5600109885863926,
+    "pool_efficiency_pct": 78.00054942931963,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 18.720468366666562,
+    "pool_scaling": 1.7318165780725683,
+    "pool_efficiency_pct": 43.29541445181421,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 14.928255466671544,
+    "pool_scaling": 2.171748570290566,
+    "pool_efficiency_pct": 27.146857128632075,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 81.65609573334223,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 53.246595500003124,
+    "pool_scaling": 1.5335458533369977,
+    "pool_efficiency_pct": 76.67729266684988,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 37.57999480000581,
+    "pool_scaling": 2.172860751256134,
+    "pool_efficiency_pct": 54.321518781403356,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 29.968198000002303,
+    "pool_scaling": 2.7247582832086183,
+    "pool_efficiency_pct": 34.059478540107726,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 04",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 163.9285645333245,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 1.677772008697661,
+    "approved_efficiency_pct": 167.77720086976612
+  },
+  {
+    "member": "Member 04",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 98.39435993332397,
+    "pool_scaling": 1.6660361899239873,
+    "pool_efficiency_pct": 83.30180949619937,
+    "approved_speedup": 2.7952288849317664,
+    "approved_efficiency_pct": 139.76144424658833
+  },
+  {
+    "member": "Member 04",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 67.81935783333513,
+    "pool_scaling": 2.4171353101894013,
+    "pool_efficiency_pct": 60.42838275473503,
+    "approved_speedup": 4.055401964670516,
+    "approved_efficiency_pct": 101.3850491167629
+  },
+  {
+    "member": "Member 04",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 62.482061533342254,
+    "pool_scaling": 2.6236100491954386,
+    "pool_efficiency_pct": 32.79512561494298,
+    "approved_speedup": 4.401819502278001,
+    "approved_efficiency_pct": 55.02274377847501
+  },
+  {
+    "member": "Member 05",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 29.45840246664981,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 17.857848966688227,
+    "pool_scaling": 1.6496053092173133,
+    "pool_efficiency_pct": 82.48026546086567,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 12.229238466670116,
+    "pool_scaling": 2.408850113352234,
+    "pool_efficiency_pct": 60.22125283380585,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 9.496536799997557,
+    "pool_scaling": 3.102015301689495,
+    "pool_efficiency_pct": 38.775191271118686,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 77.28018523335534,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 43.82268463327394,
+    "pool_scaling": 1.7634744626000753,
+    "pool_efficiency_pct": 88.17372313000376,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 26.412081266675766,
+    "pool_scaling": 2.925940763739057,
+    "pool_efficiency_pct": 73.14851909347642,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 18.663582133323263,
+    "pool_scaling": 4.1406941433485,
+    "pool_efficiency_pct": 51.75867679185625,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 05",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 151.18366843331992,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 1.049914991777094,
+    "approved_efficiency_pct": 104.9914991777094
+  },
+  {
+    "member": "Member 05",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 84.74691983331772,
+    "pool_scaling": 1.7839429294972797,
+    "pool_efficiency_pct": 89.19714647486398,
+    "approved_speedup": 1.8729884261539413,
+    "approved_efficiency_pct": 93.64942130769707
+  },
+  {
+    "member": "Member 05",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 50.642846299975645,
+    "pool_scaling": 2.9852916942662566,
+    "pool_efficiency_pct": 74.63229235665642,
+    "approved_speedup": 3.134302504637784,
+    "approved_efficiency_pct": 78.3575626159446
+  },
+  {
+    "member": "Member 05",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 35.06926773331361,
+    "pool_scaling": 4.3110015750259,
+    "pool_efficiency_pct": 53.88751968782375,
+    "approved_speedup": 4.5261851831943565,
+    "approved_efficiency_pct": 56.57731478992945
+  },
+  {
+    "member": "Member 06",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 17.712552152962115,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 10.514017972163856,
+    "pool_scaling": 1.6846606311551464,
+    "pool_efficiency_pct": 84.23303155775731,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 7.191117083420977,
+    "pool_scaling": 2.4631155281560027,
+    "pool_efficiency_pct": 61.577888203900066,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 5.55849222225758,
+    "pool_scaling": 3.1865749639869367,
+    "pool_efficiency_pct": 39.83218704983671,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 47.386796972093485,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 26.9812841527164,
+    "pool_scaling": 1.7562839746203376,
+    "pool_efficiency_pct": 87.81419873101687,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 16.863014333338167,
+    "pool_scaling": 2.810102395418702,
+    "pool_efficiency_pct": 70.25255988546755,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 11.887434653394545,
+    "pool_scaling": 3.986292951655624,
+    "pool_efficiency_pct": 49.8286618956953,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 06",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 93.3357670683569,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 0.9953954729054494,
+    "approved_efficiency_pct": 99.53954729054495
+  },
+  {
+    "member": "Member 06",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 52.2034351103163,
+    "pool_scaling": 1.7879238573308396,
+    "pool_efficiency_pct": 89.39619286654198,
+    "approved_speedup": 1.7796913134867665,
+    "approved_efficiency_pct": 88.98456567433833
+  },
+  {
+    "member": "Member 06",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 33.223936861148104,
+    "pool_scaling": 2.809292813745479,
+    "pool_efficiency_pct": 70.23232034363699,
+    "approved_speedup": 2.796357348868062,
+    "approved_efficiency_pct": 69.90893372170154
+  },
+  {
+    "member": "Member 06",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 23.486218249658123,
+    "pool_scaling": 3.974065389165646,
+    "pool_efficiency_pct": 49.67581736457058,
+    "approved_speedup": 3.955766697405717,
+    "approved_efficiency_pct": 49.44708371757146
+  },
+  {
+    "member": "Member 07",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 74.07436476668227,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 45.26559843333477,
+    "pool_scaling": 1.6364384285292461,
+    "pool_efficiency_pct": 81.82192142646231,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 29.233115866673568,
+    "pool_scaling": 2.5339195830003454,
+    "pool_efficiency_pct": 63.34798957500863,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 25.41841386667026,
+    "pool_scaling": 2.9142009078627766,
+    "pool_efficiency_pct": 36.42751134828471,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 219.4437399666834,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 90.70822030001243,
+    "pool_scaling": 2.4192266063746524,
+    "pool_efficiency_pct": 120.96133031873262,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 85.73028210000484,
+    "pool_scaling": 2.5596992636825933,
+    "pool_efficiency_pct": 63.992481592064834,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 36.984495033316,
+    "pool_scaling": 5.933398300260861,
+    "pool_efficiency_pct": 74.16747875326077,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 07",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 392.3907939333294,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 2.006943109205065,
+    "approved_efficiency_pct": 200.69431092050652
+  },
+  {
+    "member": "Member 07",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 208.75427613331703,
+    "pool_scaling": 1.879677873916874,
+    "pool_efficiency_pct": 93.9838936958437,
+    "approved_speedup": 3.7724065565826974,
+    "approved_efficiency_pct": 188.62032782913488
+  },
+  {
+    "member": "Member 07",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 152.99586330001088,
+    "pool_scaling": 2.5647150548370514,
+    "pool_efficiency_pct": 64.11787637092628,
+    "approved_speedup": 5.14723720637971,
+    "approved_efficiency_pct": 128.68093015949276
+  },
+  {
+    "member": "Member 07",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 116.63836896666908,
+    "pool_scaling": 3.364165646430294,
+    "pool_efficiency_pct": 42.052070580378675,
+    "approved_speedup": 6.7516890623276815,
+    "approved_efficiency_pct": 84.39611327909601
+  },
+  {
+    "member": "Member 08",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 33.59660503333286,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 20.33501013333383,
+    "pool_scaling": 1.6521558048432035,
+    "pool_efficiency_pct": 82.60779024216018,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 13.854377300000277,
+    "pool_scaling": 2.424981239202442,
+    "pool_efficiency_pct": 60.62453098006105,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 10.639537466667207,
+    "pool_scaling": 3.157712930528066,
+    "pool_efficiency_pct": 39.47141163160082,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 85.64239376666637,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 50.51381076666697,
+    "pool_scaling": 1.6954253196668352,
+    "pool_efficiency_pct": 84.77126598334176,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 31.993926033333537,
+    "pool_scaling": 2.6768328987645362,
+    "pool_efficiency_pct": 66.9208224691134,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 22.08631116666629,
+    "pool_scaling": 3.8776232536251656,
+    "pool_efficiency_pct": 48.47029067031457,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 08",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 168.05473553333331,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 0.9823862593104602,
+    "approved_efficiency_pct": 98.23862593104602
+  },
+  {
+    "member": "Member 08",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 98.55525500000036,
+    "pool_scaling": 1.7051829000222536,
+    "pool_efficiency_pct": 85.25914500111269,
+    "approved_speedup": 1.6751482505930242,
+    "approved_efficiency_pct": 83.7574125296512
+  },
+  {
+    "member": "Member 08",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 61.102038866667044,
+    "pool_scaling": 2.7503948910780474,
+    "pool_efficiency_pct": 68.75987227695119,
+    "approved_speedup": 2.7019501486727635,
+    "approved_efficiency_pct": 67.54875371681909
+  },
+  {
+    "member": "Member 08",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 41.75392939999998,
+    "pool_scaling": 4.024884315039661,
+    "pool_efficiency_pct": 50.311053937995766,
+    "approved_speedup": 3.953991046409157,
+    "approved_efficiency_pct": 49.424888080114464
+  },
+  {
+    "member": "Member 09",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 20.511139375991963,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 11.631447804994727,
+    "pool_scaling": 1.7634210048369179,
+    "pool_efficiency_pct": 88.17105024184589,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 7.9823865970247425,
+    "pool_scaling": 2.569549736370453,
+    "pool_efficiency_pct": 64.23874340926132,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 6.918729665669768,
+    "pool_scaling": 2.964581703165357,
+    "pool_efficiency_pct": 37.05727128956696,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 54.639305500672585,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 31.039328499988187,
+    "pool_scaling": 1.7603249857899916,
+    "pool_efficiency_pct": 88.01624928949958,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 18.91045580501668,
+    "pool_scaling": 2.8893700957846575,
+    "pool_efficiency_pct": 72.23425239461643,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 13.769334986000711,
+    "pool_scaling": 3.9681876834447265,
+    "pool_efficiency_pct": 49.60234604305908,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 09",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 108.09177070798856,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 0.9818786324328037,
+    "approved_efficiency_pct": 98.18786324328038
+  },
+  {
+    "member": "Member 09",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 58.956540014022416,
+    "pool_scaling": 1.8334144215769728,
+    "pool_efficiency_pct": 91.67072107884864,
+    "approved_speedup": 1.800190444940578,
+    "approved_efficiency_pct": 90.0095222470289
+  },
+  {
+    "member": "Member 09",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 37.13644854101585,
+    "pool_scaling": 2.9106652616123254,
+    "pool_efficiency_pct": 72.76663154030814,
+    "approved_speedup": 2.8579200265415787,
+    "approved_efficiency_pct": 71.44800066353947
+  },
+  {
+    "member": "Member 09",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 27.368239471669465,
+    "pool_scaling": 3.949533210562592,
+    "pool_efficiency_pct": 49.3691651320324,
+    "approved_speedup": 3.877962267535138,
+    "approved_efficiency_pct": 48.474528344189224
+  },
+  {
+    "member": "Member 10",
+    "images": 20,
+    "workers": 1,
+    "combined_seconds": 22.496020433298934,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 20,
+    "workers": 2,
+    "combined_seconds": 12.806860333269773,
+    "pool_scaling": 1.756560144164185,
+    "pool_efficiency_pct": 87.82800720820924,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 20,
+    "workers": 4,
+    "combined_seconds": 7.863813233290178,
+    "pool_scaling": 2.8607012610708606,
+    "pool_efficiency_pct": 71.51753152677152,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 20,
+    "workers": 8,
+    "combined_seconds": 5.6956439999630675,
+    "pool_scaling": 3.9496886451198154,
+    "pool_efficiency_pct": 49.371108063997696,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 50,
+    "workers": 1,
+    "combined_seconds": 60.08532949994939,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 50,
+    "workers": 2,
+    "combined_seconds": 31.892875866537604,
+    "pool_scaling": 1.8839733911544694,
+    "pool_efficiency_pct": 94.19866955772346,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 50,
+    "workers": 4,
+    "combined_seconds": 17.552569866684888,
+    "pool_scaling": 3.423164240695745,
+    "pool_efficiency_pct": 85.57910601739363,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 50,
+    "workers": 8,
+    "combined_seconds": 11.433378799934871,
+    "pool_scaling": 5.2552557342271955,
+    "pool_efficiency_pct": 65.69069667783994,
+    "approved_speedup": null,
+    "approved_efficiency_pct": null
+  },
+  {
+    "member": "Member 10",
+    "images": 100,
+    "workers": 1,
+    "combined_seconds": 117.48674056675131,
+    "pool_scaling": 1.0,
+    "pool_efficiency_pct": 100.0,
+    "approved_speedup": 0.9637683321009932,
+    "approved_efficiency_pct": 96.37683321009932
+  },
+  {
+    "member": "Member 10",
+    "images": 100,
+    "workers": 2,
+    "combined_seconds": 61.946803899986364,
+    "pool_scaling": 1.896574692641684,
+    "pool_efficiency_pct": 94.8287346320842,
+    "approved_speedup": 1.8278586282322296,
+    "approved_efficiency_pct": 91.39293141161147
+  },
+  {
+    "member": "Member 10",
+    "images": 100,
+    "workers": 4,
+    "combined_seconds": 34.27561596672361,
+    "pool_scaling": 3.4277061769163533,
+    "pool_efficiency_pct": 85.69265442290883,
+    "approved_speedup": 3.3035146650589455,
+    "approved_efficiency_pct": 82.58786662647364
+  },
+  {
+    "member": "Member 10",
+    "images": 100,
+    "workers": 8,
+    "combined_seconds": 22.313460366606403,
+    "pool_scaling": 5.265285555734696,
+    "pool_efficiency_pct": 65.8160694466837,
+    "approved_speedup": 5.074515478085879,
+    "approved_efficiency_pct": 63.43144347607349
+  }
+]
